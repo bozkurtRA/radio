@@ -910,24 +910,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1984,
-    "name": "Halk TV",
-    "categoryId": 0,
-    "url": "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/halktv.png",
-    "logoKey": "halktv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 63,
-    "isPopular": true,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 141,
     "name": "Radyo Banko",
     "categoryId": 1006,
@@ -1276,24 +1258,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1986,
-    "name": "Haber Global",
-    "categoryId": 0,
-    "url": "https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/haberglobal2.png",
-    "logoKey": "haberglobal2",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 102,
-    "isPopular": true,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 31,
     "name": "Lig Radyo",
     "categoryId": 103,
@@ -1499,24 +1463,6 @@
     "order": 113,
     "isPopular": true,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2150,
-    "name": "Sözcü TV",
-    "categoryId": 0,
-    "url": "https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/ytbe/szcytbe.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/sozcutv.png",
-    "logoKey": "sozcutv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 115,
-    "isPopular": true,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -2020,60 +1966,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2039,
-    "name": "TV100",
-    "categoryId": 0,
-    "url": "https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/tv100.png",
-    "logoKey": "tv100",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 171,
-    "isPopular": true,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2336,
-    "name": "TRT 1",
-    "categoryId": 0,
-    "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trt1.png",
-    "logoKey": "trt1",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 171,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2124,
-    "name": "TRT Spor",
-    "categoryId": 0,
-    "url": "https://trt.daioncdn.net/trtspor/master.m3u8?app=web",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trtspor.png",
-    "logoKey": "trtspor",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 172,
-    "isPopular": true,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 778,
     "name": "Power Türk Taptaze",
     "categoryId": "",
@@ -2298,24 +2190,6 @@
     "order": 200,
     "isPopular": true,
     "category": "Slow",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2376,
-    "name": "HT Spor",
-    "categoryId": 0,
-    "url": "https://ciner-live.ercdn.net/htspor/htspor.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/htspor.png",
-    "logoKey": "htspor",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 200,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -2560,24 +2434,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2672,
-    "name": "KRT TV",
-    "categoryId": 0,
-    "url": "https://raw.githubusercontent.com/umitm0d/-mittube/refs/heads/main/Umittube/Krt.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/krttv2.png",
-    "logoKey": "krttv2",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 220,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1131,
     "name": "Arabesk Aşk'ı",
     "categoryId": 0,
@@ -2592,24 +2448,6 @@
     "order": 221,
     "isPopular": true,
     "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1588,
-    "name": "YirmiDört(24) TV",
-    "categoryId": 0,
-    "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/yirmidorttv.png",
-    "logoKey": "yirmidorttv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 223,
-    "isPopular": true,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -2630,24 +2468,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 73,
-    "name": "TRT Müzik",
-    "categoryId": 0,
-    "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trtmuzik.png",
-    "logoKey": "trtmuzik",
-    "tags": [
-      "karışık",
-      "tivi"
-    ],
-    "order": 227,
-    "isPopular": true,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 569,
     "name": "Efsane 4'lü",
     "categoryId": 101,
@@ -2663,24 +2483,6 @@
     "order": 228,
     "isPopular": true,
     "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2008,
-    "name": "Now TV",
-    "categoryId": 0,
-    "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/nowtv.png",
-    "logoKey": "nowtv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 230,
-    "isPopular": true,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -2838,24 +2640,6 @@
     "order": 250,
     "isPopular": false,
     "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2337,
-    "name": "TRT 2",
-    "categoryId": 0,
-    "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trt2.png",
-    "logoKey": "trt2",
-    "tags": [
-      "kültür",
-      "tivi"
-    ],
-    "order": 250,
-    "isPopular": false,
-    "category": "Kültür - Sanat",
     "isVerifiedAlive": true
   },
   {
@@ -7529,24 +7313,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 737,
-    "name": "Trabzon Haber 61",
-    "categoryId": 1061,
-    "url": "https://cdn1-haber61tv.yayin.com.tr/haber61tv/haber61tv/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trabzonhaber612.png",
-    "logoKey": "trabzonhaber612",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 876,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 743,
     "name": "Konya Gözyaşı Fm",
     "categoryId": 1042,
@@ -10285,24 +10051,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1589,
-    "name": "Tvnet",
-    "categoryId": 0,
-    "url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/tvnet.png",
-    "logoKey": "tvnet",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 1639,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1590,
     "name": "BBC World",
     "categoryId": 0,
@@ -12919,24 +12667,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2007,
-    "name": "Meclis TV",
-    "categoryId": 0,
-    "url": "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/meclistv.png",
-    "logoKey": "meclistv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2027,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2011,
     "name": "Çankırı Fm",
     "categoryId": 1018,
@@ -13066,42 +12796,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2034,
-    "name": "TV 5",
-    "categoryId": 0,
-    "url": "https://ip252.ozelip.com:1936/protv5/protv5/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/tv5.png",
-    "logoKey": "tv5",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2047,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2035,
-    "name": "Kudüs TV",
-    "categoryId": 0,
-    "url": "https://yayin3.haber100.com/kudustvapp/kudustv/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kudustv.png",
-    "logoKey": "kudustv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2048,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2732,
     "name": "Hemdem Radyo",
     "categoryId": 0,
@@ -13187,24 +12881,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2044,
-    "name": "Ülke TV",
-    "categoryId": 0,
-    "url": "https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ulketv.png",
-    "logoKey": "ulketv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2056,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2048,
     "name": "Cool Radio 91.6",
     "categoryId": 0,
@@ -13249,24 +12925,6 @@
     "order": 2066,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2056,
-    "name": "Flash Haber TV",
-    "categoryId": 0,
-    "url": "https://flashhaber-live.ercdn.net/flashhaber/flashhaber.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/flashtv.png",
-    "logoKey": "flashtv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2067,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -13585,24 +13243,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2092,
-    "name": "Eko Türk",
-    "categoryId": 0,
-    "url": "https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/ytbe/ekoturk.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ekoturk.png",
-    "logoKey": "ekoturk",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2105,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2093,
     "name": "Watar Fm",
     "categoryId": 0,
@@ -13709,24 +13349,6 @@
     "order": 2115,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2114,
-    "name": "Beyaz TV",
-    "categoryId": 0,
-    "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/beyaztv.png",
-    "logoKey": "beyaztv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2117,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -13968,23 +13590,6 @@
     "logoKey": "bursafm",
     "tags": [],
     "order": 2148,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2148,
-    "name": "TRT Belgesel",
-    "categoryId": 0,
-    "url": "https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trtbelgesel.png",
-    "logoKey": "trtbelgesel",
-    "tags": [
-      "tivi"
-    ],
-    "order": 2149,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -14465,24 +14070,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2209,
-    "name": "Meltem TV",
-    "categoryId": 0,
-    "url": "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/meltemtv.png",
-    "logoKey": "meltemtv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2209,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2210,
     "name": "Karadeniz Türk",
     "categoryId": 0,
@@ -14646,23 +14233,6 @@
       "karışık"
     ],
     "order": 2226,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2227,
-    "name": "Antalya Radyo V",
-    "categoryId": 1007,
-    "url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/antalyaradyov.png",
-    "logoKey": "antalyaradyov",
-    "tags": [
-      "tivi"
-    ],
-    "order": 2227,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -15552,24 +15122,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2321,
-    "name": "Baku TV",
-    "categoryId": 0,
-    "url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bakutv.png",
-    "logoKey": "bakutv",
-    "tags": [
-      "azeri",
-      "tivi"
-    ],
-    "order": 2321,
-    "isPopular": false,
-    "category": "Azerbaycan",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2322,
     "name": "Azadlıq Radiosu",
     "categoryId": 0,
@@ -15715,24 +15267,6 @@
     "order": 2334,
     "isPopular": false,
     "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2335,
-    "name": "Bengü Türk TV",
-    "categoryId": 0,
-    "url": "https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/benguturktv.png",
-    "logoKey": "benguturktv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2335,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -16108,42 +15642,6 @@
     "order": 2370,
     "isPopular": false,
     "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2371,
-    "name": "Ekol TV",
-    "categoryId": 0,
-    "url": "https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ekoltv.png",
-    "logoKey": "ekoltv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2371,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2372,
-    "name": "CNBCE-e",
-    "categoryId": 0,
-    "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/cnbce.png",
-    "logoKey": "cnbce",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2372,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -16816,24 +16314,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2439,
-    "name": "Ulusal Kanal",
-    "categoryId": 0,
-    "url": "https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/ytbe/ulusalkanal.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ulusalkanal.png",
-    "logoKey": "ulusalkanal",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2439,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2440,
     "name": "Radyo Rock",
     "categoryId": 0,
@@ -16851,42 +16331,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2442,
-    "name": "TRT Spor Yıldız",
-    "categoryId": 0,
-    "url": "https://tv-trtspor2-esdai.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trtsporyildiz.png",
-    "logoKey": "trtsporyildiz",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2442,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2443,
-    "name": "TGRT Haber",
-    "categoryId": 0,
-    "url": "https://canli.tgrthaber.com/tgrt.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/tgrthaber.png",
-    "logoKey": "tgrthaber",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2443,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2444,
     "name": "Radio Feel",
     "categoryId": 0,
@@ -16899,24 +16343,6 @@
     "order": 2444,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2445,
-    "name": "GZT TV",
-    "categoryId": 0,
-    "url": "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/gzttv.png",
-    "logoKey": "gzttv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2445,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -17838,78 +17264,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2563,
-    "name": "TRT Avaz",
-    "categoryId": 0,
-    "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trtavaz.png",
-    "logoKey": "trtavaz",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2563,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2564,
-    "name": "TRT Türk",
-    "categoryId": 0,
-    "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trtturk.png",
-    "logoKey": "trtturk",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2564,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2565,
-    "name": "Kanal D",
-    "categoryId": 0,
-    "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kanaldtv.png",
-    "logoKey": "kanaldtv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2565,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2566,
-    "name": "Show TV",
-    "categoryId": 0,
-    "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?app=showtv_web",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/showtv.png",
-    "logoKey": "showtv",
-    "tags": [
-      "karışık",
-      "tivi"
-    ],
-    "order": 2566,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2567,
     "name": "Radyo Dilhun",
     "categoryId": 0,
@@ -18102,24 +17456,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2579,
-    "name": "Habertürk TV",
-    "categoryId": 0,
-    "url": "https://tv.ensonhaber.com/haberturk/haberturk.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/haberturktv.png",
-    "logoKey": "haberturktv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2579,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2580,
     "name": "Show Akustik",
     "categoryId": 0,
@@ -18290,24 +17626,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2591,
-    "name": "Ekol Sports TV",
-    "categoryId": 0,
-    "url": "https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ekolsportstv.png",
-    "logoKey": "ekolsportstv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2591,
-    "isPopular": false,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2594,
     "name": "Radyo Tomurcuk",
     "categoryId": 0,
@@ -18465,24 +17783,6 @@
     "order": 2607,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2608,
-    "name": "Deutsche Welle News",
-    "categoryId": 0,
-    "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/deutchwellenews.png",
-    "logoKey": "deutchwellenews",
-    "tags": [
-      "tivi",
-      "haber"
-    ],
-    "order": 2608,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -19200,23 +18500,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2673,
-    "name": "Luys TV",
-    "categoryId": 0,
-    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/luystv.png",
-    "logoKey": "luystv",
-    "tags": [
-      "tivi"
-    ],
-    "order": 2673,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2675,
     "name": "Radyo Rahmet Fm",
     "categoryId": 0,
@@ -19313,41 +18596,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2683,
-    "name": "TRT Genç",
-    "categoryId": 0,
-    "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trtgenc.png",
-    "logoKey": "trtgenc",
-    "tags": [
-      "tivi",
-      "kültür"
-    ],
-    "order": 2683,
-    "isPopular": false,
-    "category": "Kültür - Sanat",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2684,
-    "name": "DMax TV",
-    "categoryId": 0,
-    "url": "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/dmaxtv.png",
-    "logoKey": "dmaxtv",
-    "tags": [
-      "tivi"
-    ],
-    "order": 2684,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2685,
     "name": "Yaren Radyo 88.6",
     "categoryId": 1048,
@@ -19375,24 +18623,6 @@
     "order": 2686,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2688,
-    "name": "İlke TV",
-    "categoryId": 0,
-    "url": "https://stream.ilketv.com.tr/hls/ilkecanli.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ilketv.png",
-    "logoKey": "ilketv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 2688,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -19838,24 +19068,6 @@
     "order": 2723,
     "isPopular": false,
     "category": "Özgün Müzik",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2725,
-    "name": "Star",
-    "categoryId": 0,
-    "url": "https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-2/star1.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/star.png",
-    "logoKey": "star",
-    "tags": [
-      "tivi",
-      "haber"
-    ],
-    "order": 2725,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": true
   },
   {
@@ -20327,24 +19539,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 2113,
-    "name": "Tele1 TV",
-    "categoryId": 0,
-    "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/tele1tv.png",
-    "logoKey": "tele1tv",
-    "tags": [
-      "haber",
-      "tivi"
-    ],
-    "order": 218,
-    "isPopular": true,
-    "category": "Haber - Spor",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 82,
     "name": "İTÜ Radio Rock",
     "categoryId": 108,
@@ -20686,24 +19880,6 @@
     "order": 2702,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2724,
-    "name": "ATV",
-    "categoryId": 0,
-    "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/atv.png",
-    "logoKey": "atv",
-    "tags": [
-      "tivi",
-      "haber"
-    ],
-    "order": 2724,
-    "isPopular": false,
-    "category": "Haber - Spor",
     "isVerifiedAlive": false
   },
   {

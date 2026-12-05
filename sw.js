@@ -1,5 +1,5 @@
 // rAdio PWA Service Worker
-const CACHE_NAME = 'radio-v2.3.4';
+const CACHE_NAME = 'radio-v2.3.5';
 
 // Core same-origin assets to pre-cache on install
 const PRECACHE_ASSETS = [

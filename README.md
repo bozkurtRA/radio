@@ -18,7 +18,7 @@ Uygulamanın adı kesin ve değişmez şekilde **rAdio**'dur.
 
 ### 💻 Özel Masaüstü (PC) Stüdyo Arayüzü (`>= 960px`)
 - **Üç Panelli Geniş Ekran Çalışma Alanı:** Sol tarafta kitaplık ve müzik/haber/bölgesel kategoriler, ortada kart/liste görünüm seçenekli çok sütunlu istasyon kataloğu, sağda canlı şarkı bilgisi, spektrum görselleştirici ve ses mikserine sahip sabit oynatıcı konsolu.
-- **Format ve Kategori Filtreleme:** Pop, Arabesk, Yabancı, Haber & Spor, TV Kanalları, Slow, Halk Müziği, Nostalji ve Yerel istasyonlara tek tıklamayla erişim; HLS / AAC / MP3 / Canlı Akış format filtreleri ve klavye kısayolları (`Boşluk`, `←/→`, `M`, `/`, `Esc`).
+- **Format ve Kategori Filtreleme:** Pop, Arabesk, Yabancı, Haber & Spor, Slow, Halk Müziği, Nostalji ve Yerel istasyonlara tek tıklamayla erişim; HLS / AAC / MP3 / Canlı Akış format filtreleri ve klavye kısayolları (`Boşluk`, `←/→`, `M`, `/`, `Esc`).
 
 ### 📱 iOS Öncelikli Mobil Arayüz (`< 960px`)
 - **Tek Ekranlı Rehber (Tasarım 3):** Alt navigasyon sekmesi (`Radyolar`, `Favoriler`, `Ayarlar`), kayan mini oynatıcı ve tam ekran alt sayfa oynatıcı korunmuştur.

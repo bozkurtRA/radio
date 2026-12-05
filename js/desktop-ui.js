@@ -231,7 +231,7 @@ class RadioDesktopUI {
     const stations = this.app.stations || [];
     const defs = [
       { id: 'all', name: 'Tümü', icon: 'radio', match: () => true },
-      { id: 'pop', name: 'Pop', icon: 'music', match: (s, t) => t.includes('pop') || (s.category === 'Pop' && t.length > 0 && !t.includes('karışık') && !t.includes('tivi') && !t.includes('kıbrıs')) },
+      { id: 'pop', name: 'Pop', icon: 'music', match: (s, t) => t.includes('pop') || (s.category === 'Pop' && t.length > 0 && !t.includes('karışık') && !t.includes('kıbrıs')) },
       { id: 'arabesk', name: 'Arabesk', icon: 'flame', match: (s, t) => s.category === 'Arabesk' || t.includes('arabesk') },
       { id: 'yabanci', name: 'Yabancı', icon: 'globe', match: (s, t) => s.category === 'Yabancı Pop' || t.includes('yabancı') },
       { id: 'karisik', name: 'Karışık', icon: 'shuffle', match: (s, t) => t.includes('karışık') },
@@ -239,7 +239,6 @@ class RadioDesktopUI {
       { id: 'haber', name: 'Haber & Spor', icon: 'newspaper', match: (s, t) => s.category === 'Haber - Spor' || t.includes('haber') },
       { id: 'halk', name: 'Halk Müziği', icon: 'music', match: (s, t) => s.category === 'Halk Müziği' || t.includes('halkmüzik') },
       { id: 'nostalji', name: 'Nostalji', icon: 'disc', match: (s, t) => s.category === 'Nostalji' || t.includes('nostalji') },
-      { id: 'tivi', name: 'TV Kanalları', icon: 'tv', match: (s, t) => t.includes('tivi') },
       { id: 'slow', name: 'Slow', icon: 'heart', match: (s, t) => s.category === 'Slow' || t.includes('slow') },
       { id: 'kurtce', name: 'Kürtçe', icon: 'music', match: (s, t) => s.category === 'Kürtçe' || t.includes('kürtçe') },
       { id: 'azeri', name: 'Azerbaycan', icon: 'globe', match: (s, t) => s.category === 'Azerbaycan' || t.includes('azeri') },
@@ -269,7 +268,6 @@ class RadioDesktopUI {
   getDisplayCategory(st) {
     if (!st) return 'Canlı Radyo';
     const tags = Array.isArray(st.tags) ? st.tags : [];
-    if (tags.includes('tivi') && st.category === 'Pop') return 'TV Kanalı';
     if (tags.includes('karışık') && st.category === 'Pop') return 'Karışık';
     if (tags.length === 0 && st.category === 'Pop') return 'Yerel & Bölgesel';
     return st.category || 'Canlı Radyo';
@@ -282,8 +280,6 @@ class RadioDesktopUI {
         return `<svg ${base}><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>`;
       case 'globe':
         return `<svg ${base}><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`;
-      case 'tv':
-        return `<svg ${base}><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>`;
       case 'newspaper':
         return `<svg ${base}><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/></svg>`;
       case 'moon':
