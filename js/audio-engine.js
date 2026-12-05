@@ -50,9 +50,18 @@ class RadioAudioEngine {
       this.metadataService.onTrackChange(track => this._onTrackMetadata(track));
     }
 
+    this._configureAudioSession();
     this._setupNativeAudioListeners();
     this._setupNetworkListeners();
     this._setupMediaSessionHandlers();
+  }
+
+  _configureAudioSession() {
+    if (typeof navigator !== 'undefined' && 'audioSession' in navigator) {
+      try {
+        navigator.audioSession.type = 'playback';
+      } catch {}
+    }
   }
 
   _acquirePersistentAudioElement() {
@@ -126,6 +135,11 @@ class RadioAudioEngine {
   }
 
   _setupNativeAudioListeners() {
+    this.audio.addEventListener('loadedmetadata', () => {
+      if (this.isIntentionalPause || !this.currentStation) return;
+      this._setupMediaSessionHandlers();
+    });
+
     this.audio.addEventListener('playing', () => {
       if (this.isIntentionalPause) return;
       this.isPlaying = true;
@@ -136,6 +150,8 @@ class RadioAudioEngine {
       this._lastFailure = null;
       this.clearWatchdog();
       this.clearReconnect();
+      this._syncMediaSessionPlaybackState('playing');
+      this._setupMediaSessionHandlers();
       this.emit('play', this.currentStation);
     });
 
@@ -162,6 +178,7 @@ class RadioAudioEngine {
       if (this.isIntentionalPause) {
         this.isLoading = false;
         this.isReconnecting = false;
+        this._syncMediaSessionPlaybackState(this.currentStation ? 'paused' : 'none');
         this.emit('pause', this.currentStation);
       }
     });
@@ -433,7 +450,8 @@ class RadioAudioEngine {
     }
 
     const sessionId = ++this._playSessionId;
-    this._teardownPlayback(true);
+    // Preserve audio element src/session across station switches so iOS lock screen stays active
+    this._teardownPlayback(false, false);
 
     this.currentStation = station;
     this.isIntentionalPause = false;
@@ -467,7 +485,8 @@ class RadioAudioEngine {
     if (this.isPlaying) return;
     const station = this.currentStation;
     const sessionId = ++this._playSessionId;
-    this._teardownPlayback(true);
+    // Preserve audio element src/session across station switches so iOS lock screen stays active
+    this._teardownPlayback(false, false);
 
     this.isIntentionalPause = false;
     this.isLoading = true;
@@ -489,7 +508,7 @@ class RadioAudioEngine {
     }
   }
 
-  _teardownPlayback(resetAudioSrc = true) {
+  _teardownPlayback(resetAudioSrc = true, pauseAudio = true) {
     this.clearReconnect();
     this.clearWatchdog();
 
@@ -510,7 +529,9 @@ class RadioAudioEngine {
 
     this._suppressMediaErrors = true;
     try {
-      this.audio.pause();
+      if (pauseAudio) {
+        this.audio.pause();
+      }
       if (resetAudioSrc && (this.audio.hasAttribute('src') || this.audio.src)) {
         this.audio.removeAttribute('src');
         this.audio.load();
@@ -555,6 +576,9 @@ class RadioAudioEngine {
 
     // 2. Non-Safari browsers with Hls.js support
     if (isHls && window.Hls && window.Hls.isSupported()) {
+      if (!this.audio.paused) {
+        this.audio.pause();
+      }
       const hls = new window.Hls({
         enableWorker: true,
         lowLatencyMode: false,
@@ -634,6 +658,8 @@ class RadioAudioEngine {
         this._lastFailure = null;
         this.clearWatchdog();
         this.clearReconnect();
+        this._syncMediaSessionPlaybackState('playing');
+        this._setupMediaSessionHandlers();
         this.emit('play', this.currentStation);
       }).catch((err) => {
         if (sessionId !== this._playSessionId || attemptToken !== this._attemptToken || this.isIntentionalPause) return;
@@ -703,6 +729,7 @@ class RadioAudioEngine {
     }
 
     this._teardownPlayback(true);
+    this._syncMediaSessionPlaybackState(this.currentStation ? 'paused' : 'none');
     this.emit('pause', this.currentStation);
   }
 
@@ -858,6 +885,7 @@ class RadioAudioEngine {
     this.isReconnecting = false;
     this.isIntentionalPause = true;
     this._teardownPlayback(true);
+    this._syncMediaSessionPlaybackState('paused');
 
     this.emit('error', finalError);
     this.emit('pause', station);
@@ -912,25 +940,61 @@ class RadioAudioEngine {
     }
   }
 
+  _resolveMediaArtworkUrl(src) {
+    if (!src || typeof src !== 'string') return '';
+    try {
+      return new URL(src, window.location.href).href;
+    } catch {
+      return src;
+    }
+  }
+
+  _inferArtworkType(url) {
+    const lower = (url || '').split('?')[0].toLowerCase();
+    if (lower.endsWith('.jpg') || lower.endsWith('.jpeg')) return 'image/jpeg';
+    if (lower.endsWith('.webp')) return 'image/webp';
+    if (lower.endsWith('.svg')) return 'image/svg+xml';
+    return 'image/png';
+  }
+
+  _buildMediaArtwork(station, extraCoverUrl = null) {
+    const artworks = [];
+    if (extraCoverUrl) {
+      const absCover = this._resolveMediaArtworkUrl(extraCoverUrl);
+      if (absCover) {
+        artworks.push({ src: absCover, sizes: '512x512', type: this._inferArtworkType(absCover) });
+      }
+    }
+    const logoUrl = this._resolveMediaArtworkUrl(
+      station && station.logo ? station.logo : './assets/brand/icon-512.png'
+    );
+    if (logoUrl) {
+      artworks.push({ src: logoUrl, sizes: '192x192', type: this._inferArtworkType(logoUrl) });
+      artworks.push({ src: logoUrl, sizes: '512x512', type: this._inferArtworkType(logoUrl) });
+    }
+    return artworks;
+  }
+
+  _syncMediaSessionPlaybackState(state) {
+    if (!('mediaSession' in navigator)) return;
+    try {
+      navigator.mediaSession.playbackState = state;
+    } catch {}
+  }
+
   _onTrackMetadata(track) {
     if (!this.currentStation || this.currentStation.id !== track.stationId) return;
 
     if ('mediaSession' in navigator && typeof MediaMetadata === 'function') {
-      const artworks = [];
-      if (track.coverUrl) {
-        artworks.push({ src: track.coverUrl, sizes: '512x512', type: 'image/jpeg' });
-      }
-      artworks.push({ src: this.currentStation.logo || './assets/brand/icon-192.png', sizes: '192x192', type: 'image/png' });
-      artworks.push({ src: this.currentStation.logo || './assets/brand/icon-512.png', sizes: '512x512', type: 'image/png' });
-
       try {
         navigator.mediaSession.metadata = new MediaMetadata({
           title: track.title,
           artist: `${track.artist} (${this.currentStation.name})`,
           album: this.currentStation.category || 'Canlı Radyo',
-          artwork: artworks
+          artwork: this._buildMediaArtwork(this.currentStation, track.coverUrl)
         });
       } catch {}
+      this._setupMediaSessionHandlers();
     }
 
     this.emit('trackchange', track);
@@ -943,22 +1007,28 @@ class RadioAudioEngine {
         title: station.name,
         artist: 'rAdio – Canlı Radyo',
         album: station.category || 'Canlı Yayın',
-        artwork: [
-          { src: station.logo || './assets/brand/icon-192.png', sizes: '192x192', type: 'image/png' },
-          { src: station.logo || './assets/brand/icon-512.png', sizes: '512x512', type: 'image/png' }
-        ]
+        artwork: this._buildMediaArtwork(station)
       });
     } catch {}
+    this._setupMediaSessionHandlers();
   }
 
   _setupMediaSessionHandlers() {
     if (!('mediaSession' in navigator)) return;
     const handlers = [
-      ['play', () => { if (!this.isPlaying) this.playStation(this.currentStation); }],
+      ['play', () => {
+        if (!this.isPlaying && !this.isLoading && this.currentStation) {
+          this.playStation(this.currentStation);
+        }
+      }],
       ['pause', () => this.pause()],
       ['stop', () => this.pause()],
       ['previoustrack', () => { if (window.rApp) window.rApp.playAdjacentStation(-1); }],
-      ['nexttrack', () => { if (window.rApp) window.rApp.playAdjacentStation(1); }]
+      ['nexttrack', () => { if (window.rApp) window.rApp.playAdjacentStation(1); }],
+      // Clear seek handlers so iOS lock screen shows Previous/Next station instead of +-10s skip
+      ['seekbackward', null],
+      ['seekforward', null],
+      ['seekto', null]
     ];
     for (const [action, fn] of handlers) {
       try {

@@ -74,8 +74,8 @@
     "id": 36,
     "name": "Slow Türk",
     "categoryId": 104,
-    "url": "https://radyo.duhnet.tv/ak_dtvh_slowturk",
-    "format": "aac",
+    "url": "https://stream.radyotvonline.net/hls/play/slowturk.m3u8",
+    "format": "hls",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/slowturk3.png",
     "logoKey": "slowturk3",
@@ -1054,8 +1054,8 @@
     "id": 511,
     "name": "Damar Türk Fm",
     "categoryId": 101,
-    "url": "https://damarturkfm.radyotvonline.net:9025/;",
-    "format": "stream",
+    "url": "https://live.radyositesihazir.com:10997/;",
+    "format": "mp3",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/damarturkfm2.png",
     "logoKey": "damarturkfm2",
@@ -1831,21 +1831,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2230,
-    "name": "Antalya Radyo Ekspres",
-    "categoryId": 1007,
-    "url": "https://stream.netradyom.com/listen/radyo06/radio.mp3",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/antalyaradyoekspres2.png",
-    "logoKey": "antalyaradyoekspres2",
-    "tags": [],
-    "order": 144,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 72,
     "name": "TRT Nağme",
     "categoryId": 106,
@@ -2246,23 +2231,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2005,
-    "name": "Müslüm Fm",
-    "categoryId": 0,
-    "url": "https://radyo1.muslumfm.com/radio/8010/radio.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/muslumfm.png",
-    "logoKey": "muslumfm",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 192,
-    "isPopular": true,
-    "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2712,
     "name": "Alem FM Farabesk",
     "categoryId": 0,
@@ -2301,8 +2269,8 @@
     "id": 1862,
     "name": "Best Kına",
     "categoryId": 0,
-    "url": "https://hepsibest.radyotvonline.net/bestkina",
-    "format": "stream",
+    "url": "https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8",
+    "format": "hls",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bestkina.png",
     "logoKey": "bestkina",
@@ -2630,7 +2598,7 @@
     "id": 1588,
     "name": "YirmiDört(24) TV",
     "categoryId": 0,
-    "url": "https://turkmedya-live.ercdn.net/tv24/tv24_360p.m3u8",
+    "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
     "format": "hls",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/yirmidorttv.png",
@@ -2803,23 +2771,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 128,
-    "name": "Radyo Hayat",
-    "categoryId": 1001,
-    "url": "http://live4.radyotvonline.com:9450/;",
-    "format": "aac",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/adanaradyohayat3.png",
-    "logoKey": "adanaradyohayat3",
-    "tags": [
-      "dini"
-    ],
-    "order": 243,
-    "isPopular": true,
-    "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1872,
     "name": "Radyo Hayat",
     "categoryId": 1005,
@@ -2958,24 +2909,6 @@
     "order": 251,
     "isPopular": true,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2491,
-    "name": "Güney Radyo",
-    "categoryId": 1002,
-    "url": "https://radyo.yayindakiler.com:8022/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/adiyamanguneyradyo3.png",
-    "logoKey": "adiyamanguneyradyo3",
-    "tags": [
-      "özgün",
-      "kürtçe"
-    ],
-    "order": 251,
-    "isPopular": false,
-    "category": "Özgün Müzik",
     "isVerifiedAlive": true
   },
   {
@@ -3305,23 +3238,6 @@
     "order": 279,
     "isPopular": true,
     "category": "Yabancı Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1632,
-    "name": "Damar Fm Türkiye",
-    "categoryId": 0,
-    "url": "https://yayin.damarfm.com:8080/;stream.nsv",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/damarfmturkiye.png",
-    "logoKey": "damarfmturkiye",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 280,
-    "isPopular": true,
-    "category": "Arabesk",
     "isVerifiedAlive": true
   },
   {
@@ -3671,21 +3587,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 111,
-    "name": "Adana Radyo Ender",
-    "categoryId": 1001,
-    "url": "http://yayin1.yayindakiler.com:3040/;",
-    "format": "aac",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/adanaradyoender2.png",
-    "logoKey": "adanaradyoender2",
-    "tags": [],
-    "order": 302,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 112,
     "name": "Radyo 7 Ferdi Müslüm Orhan",
     "categoryId": 0,
@@ -3762,23 +3663,6 @@
     "logoKey": "adiyamanradyotek2",
     "tags": [],
     "order": 307,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 119,
-    "name": "Afyon Armoni FM",
-    "categoryId": 1003,
-    "url": "http://yayin.yayindakiler.com:4084/;",
-    "format": "aac",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/afyonarmonifm2.png",
-    "logoKey": "afyonarmonifm2",
-    "tags": [
-      "karışık"
-    ],
-    "order": 310,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -4900,21 +4784,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 261,
-    "name": "Mersin Radyo Akdeniz",
-    "categoryId": 1033,
-    "url": "https://yayin.radyoakdeniz.com/9470/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/mersinradyoakdeniz2.png",
-    "logoKey": "mersinradyoakdeniz2",
-    "tags": [],
-    "order": 431,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 264,
     "name": "Mersin Radyo Mer",
     "categoryId": 1033,
@@ -4993,23 +4862,6 @@
     "order": 443,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 269,
-    "name": "Yörük Fm",
-    "categoryId": 1033,
-    "url": "https://tr2.socialsmart.tv/tepemedya/yorukfm/icecast.audio",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/mersinyorukfm2.png",
-    "logoKey": "mersinyorukfm2",
-    "tags": [
-      "oyunhavası"
-    ],
-    "order": 446,
-    "isPopular": false,
-    "category": "Oyun Havası",
     "isVerifiedAlive": true
   },
   {
@@ -6046,21 +5898,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 399,
-    "name": "Ordu Ünye Flash Fm",
-    "categoryId": 1052,
-    "url": "https://stream.turkiyeradyolari.com/oneyflashfm/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/orduunyeflashfm.png",
-    "logoKey": "orduunyeflashfm",
-    "tags": [],
-    "order": 609,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 402,
     "name": "Ordu Melodi Fm",
     "categoryId": 1052,
@@ -6093,27 +5930,10 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 410,
-    "name": "Sakarya Radyo Net",
-    "categoryId": 1054,
-    "url": "https://streaming.brol.tech/rtfmlounge",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/sakaryaradyonet2.png",
-    "logoKey": "sakaryaradyonet2",
-    "tags": [
-      "karışık"
-    ],
-    "order": 618,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 411,
     "name": "Sakarya Ada Fm",
     "categoryId": 1054,
-    "url": "https://radyo.yayin.com.tr:6040/stream",
+    "url": "https://yayin.webfirmam.com/adafm.mp3",
     "format": "aac",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/sakaryaadafm2.png",
@@ -6169,21 +5989,6 @@
       "karışık"
     ],
     "order": 631,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 420,
-    "name": "Samsun Radyo Kulüp",
-    "categoryId": 1055,
-    "url": "https://win1.yayin.com.tr/radyokulup/radyokulup/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/samsunradyokulup2.png",
-    "logoKey": "samsunradyokulup2",
-    "tags": [],
-    "order": 633,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -6393,23 +6198,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 452,
-    "name": "Van Tutku Radyo",
-    "categoryId": 1065,
-    "url": "https://stream.turkiyeradyolari.com/tutkuradyo/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ankaratuturadyo.png",
-    "logoKey": "ankaratuturadyo",
-    "tags": [
-      "karışık"
-    ],
-    "order": 673,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 453,
     "name": "Van Serhad Fm",
     "categoryId": 1065,
@@ -6484,21 +6272,6 @@
     "logoKey": "zonguldakereglifm2",
     "tags": [],
     "order": 680,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 460,
-    "name": "Zonguldak Demokrat Fm",
-    "categoryId": 1067,
-    "url": "https://sonic.dcnet.com.tr/8078/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/zonguldakdemokratfm2.png",
-    "logoKey": "zonguldakdemokratfm2",
-    "tags": [],
-    "order": 681,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -7361,23 +7134,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 645,
-    "name": "Denizli Radyo 20",
-    "categoryId": 1020,
-    "url": "https://stream.radyo20.com/live",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/denizliradyo20_2.png",
-    "logoKey": "denizliradyo20_2",
-    "tags": [
-      "karışık"
-    ],
-    "order": 809,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 649,
     "name": "Meteorolojinin Sesi Radyosu",
     "categoryId": 0,
@@ -7459,23 +7215,6 @@
       "karışık"
     ],
     "order": 817,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 664,
-    "name": "Afyon Radyo Sultan",
-    "categoryId": 1003,
-    "url": "http://afyonradyosultan.ozelip.com:9920/;stream.mp3",
-    "format": "mp3",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/afyonradyosultan2.png",
-    "logoKey": "afyonradyosultan2",
-    "tags": [
-      "karışık"
-    ],
-    "order": 818,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -7565,23 +7304,6 @@
     "order": 827,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 686,
-    "name": "AÇS Radyosu",
-    "categoryId": "",
-    "url": "https://ip169.ozelip.com/8312/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/acsradyosu2.png",
-    "logoKey": "acsradyosu2",
-    "tags": [
-      "klasik"
-    ],
-    "order": 829,
-    "isPopular": false,
-    "category": "Klasik Müzik",
     "isVerifiedAlive": true
   },
   {
@@ -7775,23 +7497,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 733,
-    "name": "Furkan Radyo",
-    "categoryId": 1038,
-    "url": "https://radyo.yayindakiler.com:6191/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kayserifurkanradyo2.png",
-    "logoKey": "kayserifurkanradyo2",
-    "tags": [
-      "dini"
-    ],
-    "order": 869,
-    "isPopular": false,
-    "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 734,
     "name": "Ankara Radyo Gimsa",
     "categoryId": 1006,
@@ -7852,41 +7557,6 @@
     "logoKey": "konyagozyasifm2",
     "tags": [],
     "order": 878,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 750,
-    "name": "Mavi Gece Fm",
-    "categoryId": "",
-    "url": "https://kesintisizyayin.com:1656/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/mavigecefm2.png",
-    "logoKey": "mavigecefm2",
-    "tags": [
-      "slow"
-    ],
-    "order": 896,
-    "isPopular": false,
-    "category": "Slow",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 755,
-    "name": "Metropol Fm",
-    "categoryId": "",
-    "url": "https://metropol-fm.api.radiosphere.io/channels/MetropolFM/stream.mp3?quality=4",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/metropolfmde2.png",
-    "logoKey": "metropolfmde2",
-    "tags": [
-      "pop",
-      "karışık"
-    ],
-    "order": 897,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -8156,23 +7826,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 800,
-    "name": "Radyo İzmir Fm",
-    "categoryId": 1035,
-    "url": "http://usa4.fastcast4u.com:5414/mp3stream",
-    "format": "mp3",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoizmirfm2.png",
-    "logoKey": "radyoizmirfm2",
-    "tags": [
-      "nostalji"
-    ],
-    "order": 936,
-    "isPopular": false,
-    "category": "Nostalji",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 804,
     "name": "Radyo Net Fm",
     "categoryId": 1042,
@@ -8270,23 +7923,6 @@
     "order": 963,
     "isPopular": false,
     "category": "Nostalji",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 816,
-    "name": "Radyo Vatan Türkü",
-    "categoryId": "",
-    "url": "https://turku.radyovatankktc.com:9300/turkuvatan",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyovatankıbrıs.png",
-    "logoKey": "radyovatankıbrıs",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 965,
-    "isPopular": false,
-    "category": "Halk Müziği",
     "isVerifiedAlive": true
   },
   {
@@ -8498,24 +8134,6 @@
     "logoKey": "tekirdagradyocan2",
     "tags": [],
     "order": 1001,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 844,
-    "name": "Trakya Fm",
-    "categoryId": "",
-    "url": "https://stream.netradyom.com/listen/trakyafm/radio.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/trakyafm2.png",
-    "logoKey": "trakyafm2",
-    "tags": [
-      "pop",
-      "slow"
-    ],
-    "order": 1004,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -8771,23 +8389,6 @@
     "order": 1038,
     "isPopular": false,
     "category": "Yabancı Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 918,
-    "name": "Radyo Seher Yeli",
-    "categoryId": 1042,
-    "url": "https://anadolu.liderhost.com.tr:9320/;",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/konyaradyoseheryeli3.png",
-    "logoKey": "konyaradyoseheryeli3",
-    "tags": [
-      "dini"
-    ],
-    "order": 1039,
-    "isPopular": false,
-    "category": "Dini",
     "isVerifiedAlive": true
   },
   {
@@ -9086,21 +8687,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 998,
-    "name": "Radyo Çanakkale",
-    "categoryId": 1017,
-    "url": "https://radyo2.fkbs.com.tr:8018/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyocanakkale2.png",
-    "logoKey": "radyocanakkale2",
-    "tags": [],
-    "order": 1090,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1001,
     "name": "Sakarya Radyo Stop",
     "categoryId": 1054,
@@ -9226,23 +8812,6 @@
     "order": 1114,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1029,
-    "name": "Pi Cemiyeti Radyo",
-    "categoryId": 0,
-    "url": "https://karmaturkiye.radyotvonline.net/karmaturkiye",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/picemiyeti.png",
-    "logoKey": "picemiyeti",
-    "tags": [
-      "slow"
-    ],
-    "order": 1122,
-    "isPopular": false,
-    "category": "Slow",
     "isVerifiedAlive": true
   },
   {
@@ -9567,23 +9136,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1078,
-    "name": "Kurd Fm",
-    "categoryId": 0,
-    "url": "https://yayin.firatfm.com:3065/;",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kurdfm.png",
-    "logoKey": "kurdfm",
-    "tags": [
-      "kürtçe"
-    ],
-    "order": 1177,
-    "isPopular": false,
-    "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1080,
     "name": "Cizre Botan Fm",
     "categoryId": 1073,
@@ -9711,21 +9263,6 @@
     "order": 1200,
     "isPopular": false,
     "category": "Akustik",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1101,
-    "name": "Zonguldak Radyo Kulüp",
-    "categoryId": 1067,
-    "url": "https://cdn-radyokulup.yayin.com.tr/radyokulup/radyokulup/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/zonguldakradyokulup.png",
-    "logoKey": "zonguldakradyokulup",
-    "tags": [],
-    "order": 1205,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -10122,57 +9659,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1187,
-    "name": "Radyo Ayvalık",
-    "categoryId": 1010,
-    "url": "https://radyo1.radyo-dinle.tc/8006/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoayvalik.png",
-    "logoKey": "radyoayvalik",
-    "tags": [
-      "nostalji"
-    ],
-    "order": 1467,
-    "isPopular": false,
-    "category": "Nostalji",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1189,
-    "name": "Antalya Art Fm",
-    "categoryId": 1007,
-    "url": "https://anadolu.liderhost.com.tr/9338/stream/;stream.mp3",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/antalyaartfm.png",
-    "logoKey": "antalyaartfm",
-    "tags": [
-      "karışık"
-    ],
-    "order": 1468,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1191,
-    "name": "Radyo Mori",
-    "categoryId": 0,
-    "url": "https://amed.ozelip.com/8040/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyomori.png",
-    "logoKey": "radyomori",
-    "tags": [
-      "kürtçe"
-    ],
-    "order": 1482,
-    "isPopular": false,
-    "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1192,
     "name": "Kocaeli Radyo Çağdaş",
     "categoryId": 1041,
@@ -10250,21 +9736,6 @@
     "logoKey": "yozgatbogazliyanfm2",
     "tags": [],
     "order": 1572,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1209,
-    "name": "Radyo Kafses",
-    "categoryId": 0,
-    "url": "https://radyo1.radyo-dinle.tc/8072/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyokafses.png",
-    "logoKey": "radyokafses",
-    "tags": [],
-    "order": 1573,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -10631,23 +10102,6 @@
     "order": 1622,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1518,
-    "name": "Kürdi Fm",
-    "categoryId": 0,
-    "url": "https://anadolu.liderhost.com.tr:10939/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kurdifm.png",
-    "logoKey": "kurdifm",
-    "tags": [
-      "kürtçe"
-    ],
-    "order": 1623,
-    "isPopular": false,
-    "category": "Kürtçe",
     "isVerifiedAlive": true
   },
   {
@@ -11128,23 +10582,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1618,
-    "name": "Mega Aşk Fm",
-    "categoryId": 1045,
-    "url": "https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/megaaskfm5.png",
-    "logoKey": "megaaskfm5",
-    "tags": [
-      "karışık"
-    ],
-    "order": 1682,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1620,
     "name": "The Rock Radio",
     "categoryId": 0,
@@ -11159,57 +10596,6 @@
     "order": 1685,
     "isPopular": false,
     "category": "Rock",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1622,
-    "name": "Radyo Mega",
-    "categoryId": 0,
-    "url": "https://ip169.ozelip.com/8210/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyomega102.png",
-    "logoKey": "radyomega102",
-    "tags": [
-      "pop"
-    ],
-    "order": 1686,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1629,
-    "name": "Haktan Fm",
-    "categoryId": 0,
-    "url": "https://anadolu.liderhost.com.tr:3696/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/haktanfm2.png",
-    "logoKey": "haktanfm2",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 1696,
-    "isPopular": false,
-    "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1631,
-    "name": "Kendini Dinle",
-    "categoryId": 0,
-    "url": "https://dijimedya2.radyotvonline.net/karmaturkiye",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kendinidinle2.png",
-    "logoKey": "kendinidinle2",
-    "tags": [
-      "karışık"
-    ],
-    "order": 1699,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -11228,24 +10614,6 @@
     "order": 1701,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1635,
-    "name": "Mega Türk Fm",
-    "categoryId": 0,
-    "url": "https://anadolu.liderhost.com.tr/8078/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/megaturkfm.png",
-    "logoKey": "megaturkfm",
-    "tags": [
-      "arabesk",
-      "slow"
-    ],
-    "order": 1702,
-    "isPopular": false,
-    "category": "Arabesk",
     "isVerifiedAlive": true
   },
   {
@@ -11415,23 +10783,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1678,
-    "name": "Biz Fm",
-    "categoryId": 0,
-    "url": "https://radyocast.com:8152/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bizfm.png",
-    "logoKey": "bizfm",
-    "tags": [
-      "pop"
-    ],
-    "order": 1725,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2378,
     "name": "Samsun Fıstık Fm",
     "categoryId": 1055,
@@ -11476,24 +10827,6 @@
     "order": 1729,
     "isPopular": false,
     "category": "Yabancı Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1685,
-    "name": "Girdap Fm",
-    "categoryId": 0,
-    "url": "https://kesintisizyayin.com:1656/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/girdapfm2.png",
-    "logoKey": "girdapfm2",
-    "tags": [
-      "slow",
-      "arabesk"
-    ],
-    "order": 1733,
-    "isPopular": false,
-    "category": "Slow",
     "isVerifiedAlive": true
   },
   {
@@ -11562,24 +10895,6 @@
       "slow"
     ],
     "order": 1740,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1699,
-    "name": "Radyo S",
-    "categoryId": 0,
-    "url": "https://icecast.netmedya.net/radyos",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyos.png",
-    "logoKey": "radyos",
-    "tags": [
-      "pop",
-      "yabancı"
-    ],
-    "order": 1744,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -11689,21 +11004,6 @@
     "logoKey": "sokeradyotempo",
     "tags": [],
     "order": 1763,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1717,
-    "name": "Uşak Radyo Sevtek",
-    "categoryId": 1064,
-    "url": "https://sevtekfm.ozelip.com/8020/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/usakradyosevtek2.png",
-    "logoKey": "usakradyosevtek2",
-    "tags": [],
-    "order": 1767,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -11846,38 +11146,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1737,
-    "name": "İzmir Kardelen Fm",
-    "categoryId": 1035,
-    "url": "http://178.32.4.127:8358/;",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/izmirkardelenfm.png",
-    "logoKey": "izmirkardelenfm",
-    "tags": [],
-    "order": 1784,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1738,
-    "name": "Radyo Tatlıses",
-    "categoryId": 0,
-    "url": "https://sslyayin.radyoyayini.com:7056/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyotatlises2.png",
-    "logoKey": "radyotatlises2",
-    "tags": [
-      "karışık"
-    ],
-    "order": 1785,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1739,
     "name": "ABC Lounge Radio",
     "categoryId": 0,
@@ -11930,23 +11198,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1744,
-    "name": "İkra Fm",
-    "categoryId": 0,
-    "url": "https://anadolu.liderhost.com.tr/9006/stream;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ikrafm3.png",
-    "logoKey": "ikrafm3",
-    "tags": [
-      "dini"
-    ],
-    "order": 1792,
-    "isPopular": false,
-    "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1750,
     "name": "Aksaray Mavi Radyo",
     "categoryId": 1068,
@@ -11957,21 +11208,6 @@
     "logoKey": "aksaraymaviradyo2",
     "tags": [],
     "order": 1793,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1757,
-    "name": "Amasya Art Fm",
-    "categoryId": 1005,
-    "url": "https://yayin1.canlitv.fun:8014/stream?/;stream.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/amasyaartfm2.png",
-    "logoKey": "amasyaartfm2",
-    "tags": [],
-    "order": 1798,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -12223,24 +11459,6 @@
     "logoKey": "trtvotworld2",
     "tags": [],
     "order": 1828,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1785,
-    "name": "Karma Türk Fm",
-    "categoryId": 0,
-    "url": "https://karmaturkiye.radyotvonline.net/karmaturkiye",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/karmaturkfm2.png",
-    "logoKey": "karmaturkfm2",
-    "tags": [
-      "pop",
-      "karışık"
-    ],
-    "order": 1829,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -12733,8 +11951,8 @@
     "id": 1834,
     "name": "Hazar Fm",
     "categoryId": 0,
-    "url": "https://yayin.hazarfm.com/0056/stream.mp3",
-    "format": "mp3",
+    "url": "https://radyo.yayin.com.tr:8286/stream",
+    "format": "aac",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/hazarfm.png",
     "logoKey": "hazarfm",
@@ -12895,57 +12113,6 @@
     "order": 1900,
     "isPopular": false,
     "category": "Yabancı Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1863,
-    "name": "Best Rap",
-    "categoryId": 0,
-    "url": "https://hepsibest.radyotvonline.net/bestrap",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bestrap.png",
-    "logoKey": "bestrap",
-    "tags": [
-      "rap"
-    ],
-    "order": 1901,
-    "isPopular": false,
-    "category": "Rap & Hip-Hop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1864,
-    "name": "Best Hit",
-    "categoryId": 0,
-    "url": "https://hepsibest.radyotvonline.net/besthit",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/besthit.png",
-    "logoKey": "besthit",
-    "tags": [
-      "yabancı"
-    ],
-    "order": 1902,
-    "isPopular": false,
-    "category": "Yabancı Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1865,
-    "name": "Best Slow",
-    "categoryId": 0,
-    "url": "https://hepsibest.radyotvonline.net/bestslow",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bestslow.png",
-    "logoKey": "bestslow",
-    "tags": [
-      "slow"
-    ],
-    "order": 1903,
-    "isPopular": false,
-    "category": "Slow",
     "isVerifiedAlive": true
   },
   {
@@ -13253,23 +12420,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1908,
-    "name": "Nur Radyo",
-    "categoryId": 1021,
-    "url": "https://yayin5.radyohizmeti.com/8106/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/diyarbakirnurradyo.png",
-    "logoKey": "diyarbakirnurradyo",
-    "tags": [
-      "dini"
-    ],
-    "order": 1945,
-    "isPopular": false,
-    "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1909,
     "name": "Birlik Fm",
     "categoryId": 1038,
@@ -13301,21 +12451,6 @@
     "order": 1947,
     "isPopular": false,
     "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1910,
-    "name": "Amasya Dost Fm",
-    "categoryId": 1005,
-    "url": "https://yayin1.canlitv.fun:8020/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/amasyaradyodost2.png",
-    "logoKey": "amasyaradyodost2",
-    "tags": [],
-    "order": 1949,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -13382,40 +12517,6 @@
     "order": 1955,
     "isPopular": false,
     "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1920,
-    "name": "Radyo Yıldız Fm",
-    "categoryId": 0,
-    "url": "https://radyo1.radyo-dinle.tc/8138/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoyildizfm.png",
-    "logoKey": "radyoyildizfm",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 1961,
-    "isPopular": false,
-    "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1922,
-    "name": "Radyo Duru",
-    "categoryId": 0,
-    "url": "https://radyo1.radyo-dinle.tc/8138/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoduru.png",
-    "logoKey": "radyoduru",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 1963,
-    "isPopular": false,
-    "category": "Halk Müziği",
     "isVerifiedAlive": true
   },
   {
@@ -13565,23 +12666,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 1944,
-    "name": "Kavanoz Radyo",
-    "categoryId": 0,
-    "url": "https://live.radyositesihazir.com/8072/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kavanozradyo.png",
-    "logoKey": "kavanozradyo",
-    "tags": [
-      "karışık"
-    ],
-    "order": 1975,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 1946,
     "name": "Radyo Zonguldak",
     "categoryId": 1067,
@@ -13645,41 +12729,6 @@
     "order": 1981,
     "isPopular": false,
     "category": "Nostalji",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1956,
-    "name": "Line Radio",
-    "categoryId": 0,
-    "url": "https://online.radioline.fm:8443/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/lineradio.png",
-    "logoKey": "lineradio",
-    "tags": [
-      "yabancı"
-    ],
-    "order": 1984,
-    "isPopular": false,
-    "category": "Yabancı Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 1958,
-    "name": "Keyf Fm",
-    "categoryId": 1050,
-    "url": "https://streamtr.turkiyeradyolari.com/15188/;",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/keyffm2.png",
-    "logoKey": "keyffm2",
-    "tags": [
-      "oyunhavası",
-      "arabesk"
-    ],
-    "order": 1986,
-    "isPopular": false,
-    "category": "Oyun Havası",
     "isVerifiedAlive": true
   },
   {
@@ -14017,23 +13066,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2029,
-    "name": "Dicle Fm",
-    "categoryId": 0,
-    "url": "https://dicle-rojavaradio.radioca.st/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/diclefm2.png",
-    "logoKey": "diclefm2",
-    "tags": [
-      "kürtçe"
-    ],
-    "order": 2046,
-    "isPopular": false,
-    "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2034,
     "name": "TV 5",
     "categoryId": 0,
@@ -14188,23 +13220,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2049,
-    "name": "Kıbrıs First Fm",
-    "categoryId": 0,
-    "url": "http://www.kibrisfirstfm.com/firstfm.php",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kibrisfirstfm.png",
-    "logoKey": "kibrisfirstfm",
-    "tags": [
-      "pop"
-    ],
-    "order": 2062,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2051,
     "name": "Sim Radyo",
     "categoryId": 0,
@@ -14217,23 +13232,6 @@
       "kıbrıs"
     ],
     "order": 2063,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2052,
-    "name": "Radyo Havadis",
-    "categoryId": 0,
-    "url": "https://live.radyositesihazir.com/8012/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyohavadis.png",
-    "logoKey": "radyohavadis",
-    "tags": [
-      "kıbrıs"
-    ],
-    "order": 2064,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -14320,21 +13318,6 @@
     "order": 2073,
     "isPopular": false,
     "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2064,
-    "name": "Radyo Hür",
-    "categoryId": 1026,
-    "url": "https://stream.turkiyeradyolari.com/hurfm/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyohur.png",
-    "logoKey": "radyohur",
-    "tags": [],
-    "order": 2076,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -14450,21 +13433,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2079,
-    "name": "Radyo Günebakan",
-    "categoryId": 1022,
-    "url": "http://193.255.140.62:8000/stream",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyogunebakan2.png",
-    "logoKey": "radyogunebakan2",
-    "tags": [],
-    "order": 2088,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2080,
     "name": "Beydili Radyo",
     "categoryId": 1027,
@@ -14475,21 +13443,6 @@
     "logoKey": "beydiliradyo",
     "tags": [],
     "order": 2089,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2082,
-    "name": "Radyo Bir Dünya",
-    "categoryId": 0,
-    "url": "https://live2.radyo.in/8014/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyobirdunya.png",
-    "logoKey": "radyobirdunya",
-    "tags": [],
-    "order": 2090,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -14843,21 +13796,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2122,
-    "name": "İmparator Fm",
-    "categoryId": 1054,
-    "url": "https://stream.turkiyeradyolari.com/imparatorfm/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/sakaryaimparatorfm2.png",
-    "logoKey": "sakaryaimparatorfm2",
-    "tags": [],
-    "order": 2125,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2125,
     "name": "Radyo Trio",
     "categoryId": 0,
@@ -14956,21 +13894,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2134,
-    "name": "KRT Hatay Fm",
-    "categoryId": 1031,
-    "url": "https://radyo1.radyo-dinle.tc/8192/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/krthatayfm.png",
-    "logoKey": "krthatayfm",
-    "tags": [],
-    "order": 2136,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2135,
     "name": "Fırat Fm Pop",
     "categoryId": 0,
@@ -14985,38 +13908,6 @@
     "order": 2137,
     "isPopular": false,
     "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2136,
-    "name": "Giresun Ada Fm",
-    "categoryId": 1028,
-    "url": "https://radyo.yayin.com.tr:6040/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/giresunadafm.png",
-    "logoKey": "giresunadafm",
-    "tags": [],
-    "order": 2138,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2138,
-    "name": "Radyo Hece",
-    "categoryId": 0,
-    "url": "https://radio.kurandersleri.net:8010/live",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyohece.png",
-    "logoKey": "radyohece",
-    "tags": [
-      "dini"
-    ],
-    "order": 2140,
-    "isPopular": false,
-    "category": "Dini",
     "isVerifiedAlive": true
   },
   {
@@ -15330,21 +14221,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2179,
-    "name": "Radyo Muğla",
-    "categoryId": 1048,
-    "url": "http://yayin.yayindakiler.com:3006/;",
-    "format": "aac",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyomugla.png",
-    "logoKey": "radyomugla",
-    "tags": [],
-    "order": 2179,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2182,
     "name": "Radyo Şeker",
     "categoryId": 1059,
@@ -15389,23 +14265,6 @@
     "order": 2184,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2190,
-    "name": "Arin Fm",
-    "categoryId": 0,
-    "url": "https://ilahi.ozelip.com/8042/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/arinfm2.png",
-    "logoKey": "arinfm2",
-    "tags": [
-      "kürtçe"
-    ],
-    "order": 2190,
-    "isPopular": false,
-    "category": "Kürtçe",
     "isVerifiedAlive": true
   },
   {
@@ -15474,21 +14333,6 @@
     "order": 2195,
     "isPopular": false,
     "category": "Rap & Hip-Hop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2196,
-    "name": "Radyo A",
-    "categoryId": 0,
-    "url": "http://canli.radyoa.anadolu.edu.tr:44445/Radyo_A_MP3",
-    "format": "mp3",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoa.png",
-    "logoKey": "radyoa",
-    "tags": [],
-    "order": 2196,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -15642,8 +14486,8 @@
     "id": 2210,
     "name": "Karadeniz Türk",
     "categoryId": 0,
-    "url": "https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8",
-    "format": "hls",
+    "url": "https://ip231.ozelip.com:8042/;",
+    "format": "mp3",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/karadenizturk.png",
     "logoKey": "karadenizturk",
@@ -15687,24 +14531,6 @@
     "order": 2211,
     "isPopular": false,
     "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2212,
-    "name": "Lounge.fm",
-    "categoryId": 0,
-    "url": "https://s35.derstream.net/digital.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/loungefmwien.png",
-    "logoKey": "loungefmwien",
-    "tags": [
-      "yabancı",
-      "lounge"
-    ],
-    "order": 2212,
-    "isPopular": false,
-    "category": "Yabancı Pop",
     "isVerifiedAlive": true
   },
   {
@@ -15839,23 +14665,6 @@
     "order": 2227,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2228,
-    "name": "Tempo Fm",
-    "categoryId": 0,
-    "url": "https://yayin.turkhosted.com:6050/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kardeniztempofm.png",
-    "logoKey": "kardeniztempofm",
-    "tags": [
-      "karadeniz"
-    ],
-    "order": 2228,
-    "isPopular": false,
-    "category": "Karadeniz",
     "isVerifiedAlive": true
   },
   {
@@ -16163,40 +14972,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2252,
-    "name": "Naxçıvan Radiosu",
-    "categoryId": 0,
-    "url": "http://s33.myradiostream.com:12782/",
-    "format": "mp3",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/naxcivanradiosu.png",
-    "logoKey": "naxcivanradiosu",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2252,
-    "isPopular": false,
-    "category": "Azerbaycan",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2253,
-    "name": "ANS ÇM Radio",
-    "categoryId": 0,
-    "url": "https://live.ansradio.ws:8443/mp3_128",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/anscmradio.png",
-    "logoKey": "anscmradio",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2253,
-    "isPopular": false,
-    "category": "Azerbaycan",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2255,
     "name": "Radyo Sibiraya - Радио Сибирь",
     "categoryId": 0,
@@ -16207,21 +14982,6 @@
     "logoKey": "radyosibirya",
     "tags": [],
     "order": 2255,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2260,
-    "name": "Lokum Fm",
-    "categoryId": 0,
-    "url": "https://live.radyositesihazir.com/8006/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/lokumfmbe.png",
-    "logoKey": "lokumfmbe",
-    "tags": [],
-    "order": 2260,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -16380,23 +15140,6 @@
     "order": 2271,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2273,
-    "name": "Radyo Alevi",
-    "categoryId": 0,
-    "url": "https://radyo2.fkbs.com.tr/8008/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoalevi.png",
-    "logoKey": "radyoalevi",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 2273,
-    "isPopular": false,
-    "category": "Halk Müziği",
     "isVerifiedAlive": true
   },
   {
@@ -16603,36 +15346,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2293,
-    "name": "Fm Zade",
-    "categoryId": 0,
-    "url": "https://oyunzade.yayin.com.tr/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/fmzade.png",
-    "logoKey": "fmzade",
-    "tags": [],
-    "order": 2293,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2294,
-    "name": "Radyo Naz",
-    "categoryId": 0,
-    "url": "https://radyonaz.ozelip.com/8230/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyonaz.png",
-    "logoKey": "radyonaz",
-    "tags": [],
-    "order": 2294,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2295,
     "name": "İlim Radyo",
     "categoryId": 0,
@@ -16647,23 +15360,6 @@
     "order": 2295,
     "isPopular": false,
     "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2297,
-    "name": "Radio Marneuli",
-    "categoryId": 0,
-    "url": "http://stream.it-solutions.ge:8000/mp3-radiomarneulifm",
-    "format": "mp3",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radiomarneuli.png",
-    "logoKey": "radiomarneuli",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2297,
-    "isPopular": false,
-    "category": "Azerbaycan",
     "isVerifiedAlive": true
   },
   {
@@ -16696,21 +15392,6 @@
     "order": 2300,
     "isPopular": false,
     "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2301,
-    "name": "Radyo 9",
-    "categoryId": 1009,
-    "url": "https://radyo.yayin.com.tr:4010/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/aydinradyo9.png",
-    "logoKey": "aydinradyo9",
-    "tags": [],
-    "order": 2301,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -16836,23 +15517,6 @@
     "order": 2313,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2317,
-    "name": "Barama Radyo",
-    "categoryId": 0,
-    "url": "https://cast4.asurahosting.com/proxy/azmtvmir/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/baramaradyo.png",
-    "logoKey": "baramaradyo",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2317,
-    "isPopular": false,
-    "category": "Azerbaycan",
     "isVerifiedAlive": true
   },
   {
@@ -17007,8 +15671,8 @@
     "id": 2330,
     "name": "HKÜ Radyo 106.8",
     "categoryId": 0,
-    "url": "https://stream2.rtvtakip.com:7007/1",
-    "format": "stream",
+    "url": "https://radio.hku.edu.tr/listen/hku_radyo/radio.mp3",
+    "format": "mp3",
     "isHttps": true,
     "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/hkuradyo.png",
     "logoKey": "hkuradyo",
@@ -17225,23 +15889,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2348,
-    "name": "Roj Radyo",
-    "categoryId": 0,
-    "url": "https://ssl22.radyotelekom.com:8172/;",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/rojradyo.png",
-    "logoKey": "rojradyo",
-    "tags": [
-      "kürtçe"
-    ],
-    "order": 2348,
-    "isPopular": false,
-    "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2349,
     "name": "Nirvana Fm",
     "categoryId": 0,
@@ -17275,24 +15922,6 @@
     "order": 2350,
     "isPopular": false,
     "category": "Halk Müziği",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2351,
-    "name": "Radyo AşkıVatan",
-    "categoryId": 0,
-    "url": "https://ssl22.radyotelekom.com/8002/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoaskivatan.png",
-    "logoKey": "radyoaskivatan",
-    "tags": [
-      "pop",
-      "slow"
-    ],
-    "order": 2351,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -17379,23 +16008,6 @@
     "order": 2357,
     "isPopular": false,
     "category": "Klasik Müzik",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2358,
-    "name": "Alaşehir Damar Fm",
-    "categoryId": 0,
-    "url": "https://anadolu.liderhost.com.tr:8358/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/alasehirdamarfm.png",
-    "logoKey": "alasehirdamarfm",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 2358,
-    "isPopular": false,
-    "category": "Arabesk",
     "isVerifiedAlive": true
   },
   {
@@ -17567,23 +16179,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2375,
-    "name": "Radyo Karadeniz",
-    "categoryId": 1041,
-    "url": "https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kocaeliradyokaradeniz.png",
-    "logoKey": "kocaeliradyokaradeniz",
-    "tags": [
-      "karadeniz"
-    ],
-    "order": 2375,
-    "isPopular": false,
-    "category": "Karadeniz",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2377,
     "name": "SG Radyo(Sahil Güvenlik)",
     "categoryId": 0,
@@ -17631,23 +16226,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2382,
-    "name": "Bilgi Radyo",
-    "categoryId": 1043,
-    "url": "https://go.bilgiport.net/live",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kutahyabilgiradyo2.png",
-    "logoKey": "kutahyabilgiradyo2",
-    "tags": [
-      "dini"
-    ],
-    "order": 2382,
-    "isPopular": false,
-    "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2384,
     "name": "Radyo Dubai",
     "categoryId": 0,
@@ -17660,23 +16238,6 @@
     "order": 2384,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2385,
-    "name": "Bitlis Fm",
-    "categoryId": 1013,
-    "url": "https://ssl22.radyotelekom.com:8172/;",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bitlisfm.png",
-    "logoKey": "bitlisfm",
-    "tags": [
-      "kürtçe"
-    ],
-    "order": 2385,
-    "isPopular": false,
-    "category": "Kürtçe",
     "isVerifiedAlive": true
   },
   {
@@ -17958,121 +16519,6 @@
     "order": 2412,
     "isPopular": false,
     "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2414,
-    "name": "Kiss Genç",
-    "categoryId": 0,
-    "url": "https://dijimedya.radyotvonline.net/gncradyo",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kissgenc.png",
-    "logoKey": "kissgenc",
-    "tags": [
-      "pop"
-    ],
-    "order": 2414,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2415,
-    "name": "Kiss Gold",
-    "categoryId": 0,
-    "url": "https://dijimedya.radyotvonline.net/goldfm",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kissgold.png",
-    "logoKey": "kissgold",
-    "tags": [
-      "yabancı"
-    ],
-    "order": 2415,
-    "isPopular": false,
-    "category": "Yabancı Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2416,
-    "name": "Kiss Gold Türk",
-    "categoryId": 0,
-    "url": "https://dijimedya.radyotvonline.net/goldturk",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kissgoldturk.png",
-    "logoKey": "kissgoldturk",
-    "tags": [
-      "akustik"
-    ],
-    "order": 2416,
-    "isPopular": false,
-    "category": "Akustik",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2417,
-    "name": "Kiss Egenin Sesi",
-    "categoryId": 0,
-    "url": "https://dijimedya.radyotvonline.net/radyoegeninsesi",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kissegeninsesi.png",
-    "logoKey": "kissegeninsesi",
-    "tags": [],
-    "order": 2417,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2418,
-    "name": "Kiss Beatbox",
-    "categoryId": 0,
-    "url": "https://dijimedya.radyotvonline.net/radiobeatbox",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kissbeatbox.png",
-    "logoKey": "kissbeatbox",
-    "tags": [
-      "rap"
-    ],
-    "order": 2418,
-    "isPopular": false,
-    "category": "Rap & Hip-Hop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2419,
-    "name": "Kiss Musiki",
-    "categoryId": 0,
-    "url": "https://dijimedya.radyotvonline.net/radyomusiki",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kissmusiki.png",
-    "logoKey": "kissmusiki",
-    "tags": [
-      "nostalji"
-    ],
-    "order": 2419,
-    "isPopular": false,
-    "category": "Nostalji",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2420,
-    "name": "Kiss FK",
-    "categoryId": 0,
-    "url": "https://dijimedya.radyotvonline.net/radiofk",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kissfk.png",
-    "logoKey": "kissfk",
-    "tags": [],
-    "order": 2420,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -18474,21 +16920,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2446,
-    "name": "Radyo Move",
-    "categoryId": 0,
-    "url": "https://yayin5.radyohizmeti.com/8246/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyomove.png",
-    "logoKey": "radyomove",
-    "tags": [],
-    "order": 2446,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2447,
     "name": "Black Classical",
     "categoryId": 0,
@@ -18503,23 +16934,6 @@
     "order": 2447,
     "isPopular": false,
     "category": "Klasik Müzik",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2449,
-    "name": "Bilebilirsin Radyo",
-    "categoryId": 0,
-    "url": "https://radyo.yayin.com.tr:5150/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bilebilirsinradyo.png",
-    "logoKey": "bilebilirsinradyo",
-    "tags": [
-      "karışık"
-    ],
-    "order": 2449,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -18719,21 +17133,6 @@
     "logoKey": "adanjestfm",
     "tags": [],
     "order": 2487,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2488,
-    "name": "Adana Lider Fm",
-    "categoryId": 1001,
-    "url": "https://radyo1.radyo-dinle.tc/8108/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/adanaliderfm3.png",
-    "logoKey": "adanaliderfm3",
-    "tags": [],
-    "order": 2488,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -18978,21 +17377,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2511,
-    "name": "Radyo Uni 14",
-    "categoryId": 1014,
-    "url": "http://baiburadyo.ibu.edu.tr:8000/yayin",
-    "format": "aac",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyouni14.png",
-    "logoKey": "radyouni14",
-    "tags": [],
-    "order": 2511,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2512,
     "name": "Bursa Karadeniz Fm",
     "categoryId": 1016,
@@ -19035,21 +17419,6 @@
     "logoKey": "kentdeharadyo",
     "tags": [],
     "order": 2515,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2516,
-    "name": "Edirne Radyo Su",
-    "categoryId": 1022,
-    "url": "https://radyo1.radyo-dinle.tc/8022/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/edirneradyosu.png",
-    "logoKey": "edirneradyosu",
-    "tags": [],
-    "order": 2516,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -19297,21 +17666,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2540,
-    "name": "Radyo MerKoç",
-    "categoryId": 1033,
-    "url": "https://host10.onlineradyotv.net/8030/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyomerkoc.png",
-    "logoKey": "radyomerkoc",
-    "tags": [],
-    "order": 2540,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2541,
     "name": "Mersin Sun Radyo",
     "categoryId": 1033,
@@ -19322,21 +17676,6 @@
     "logoKey": "mersinsunradyo",
     "tags": [],
     "order": 2541,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2543,
-    "name": "Likya Class Fm",
-    "categoryId": 1048,
-    "url": "https://yayin1.canlitv.fun:8026/stream?/;stream.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/likyaclassfm.png",
-    "logoKey": "likyaclassfm",
-    "tags": [],
-    "order": 2543,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -19354,23 +17693,6 @@
     "order": 2544,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2547,
-    "name": "Radyo Karadeniz",
-    "categoryId": 1053,
-    "url": "https://dinle.radyokaradeniz.com/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/rizeradyokaradeniz2.png",
-    "logoKey": "rizeradyokaradeniz2",
-    "tags": [
-      "karadeniz"
-    ],
-    "order": 2547,
-    "isPopular": false,
-    "category": "Karadeniz",
     "isVerifiedAlive": true
   },
   {
@@ -19406,21 +17728,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2550,
-    "name": "OMÜ Radyo",
-    "categoryId": 1055,
-    "url": "https://omuradyo.ozelip.com/8042/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/omuradyo.png",
-    "logoKey": "omuradyo",
-    "tags": [],
-    "order": 2550,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2551,
     "name": "Terme Tempo Fm",
     "categoryId": 1055,
@@ -19431,38 +17738,6 @@
     "logoKey": "termetempofm",
     "tags": [],
     "order": 2551,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2552,
-    "name": "CÜ Radyo",
-    "categoryId": 1058,
-    "url": "https://ip1.ozelip.com/8046/stream/;stream.mp3",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/curadyo.png",
-    "logoKey": "curadyo",
-    "tags": [],
-    "order": 2552,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2553,
-    "name": "Sivas Radyo 4",
-    "categoryId": 1058,
-    "url": "https://radyo.yayin.com.tr:6148/mp3/1/?icy=http",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/sivasradyo4.png",
-    "logoKey": "sivasradyo4",
-    "tags": [
-      "karışık"
-    ],
-    "order": 2553,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -20015,21 +18290,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2590,
-    "name": "Biber Fm",
-    "categoryId": 1026,
-    "url": "https://radyo1.radyo-dinle.tc:8142/;stream.nsv",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/esksehirbiberfm.png",
-    "logoKey": "esksehirbiberfm",
-    "tags": [],
-    "order": 2590,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2591,
     "name": "Ekol Sports TV",
     "categoryId": 0,
@@ -20045,21 +18305,6 @@
     "order": 2591,
     "isPopular": false,
     "category": "Haber - Spor",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2593,
-    "name": "Radyo Balıkesir",
-    "categoryId": 1010,
-    "url": "https://anadolu.liderhost.com.tr:6010/;stream.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyobalikesir2.png",
-    "logoKey": "radyobalikesir2",
-    "tags": [],
-    "order": 2593,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -20324,21 +18569,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2616,
-    "name": "Radyo Dolu",
-    "categoryId": 1054,
-    "url": "https://sslyayin.radyoyayini.com:7070/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyodolu.png",
-    "logoKey": "radyodolu",
-    "tags": [],
-    "order": 2616,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2617,
     "name": "Nostalji Keyif",
     "categoryId": 0,
@@ -20437,23 +18667,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2625,
-    "name": "+1 Arabesk Fm",
-    "categoryId": 1035,
-    "url": "https://arabeskrd.radyotvonline.net:9025/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/artibirarabeskfm.png",
-    "logoKey": "artibirarabeskfm",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 2625,
-    "isPopular": false,
-    "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2627,
     "name": "Radyo Nabız",
     "categoryId": 0,
@@ -20548,24 +18761,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2635,
-    "name": "Soğuksu Fm",
-    "categoryId": 1006,
-    "url": "http://alternatifradyo.radyotvyayini.com:9150/;",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/soguksufm.png",
-    "logoKey": "soguksufm",
-    "tags": [
-      "arabesk",
-      "oyunhavası"
-    ],
-    "order": 2635,
-    "isPopular": false,
-    "category": "Arabesk",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2642,
     "name": "Dalğa Fm",
     "categoryId": 0,
@@ -20648,23 +18843,6 @@
     "order": 2647,
     "isPopular": false,
     "category": "Halk Müziği",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2648,
-    "name": "Cide Fm",
-    "categoryId": 0,
-    "url": "https://radyo.viyanafm.at/cidefm/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/cidefm.png",
-    "logoKey": "cidefm",
-    "tags": [
-      "karadeniz"
-    ],
-    "order": 2648,
-    "isPopular": false,
-    "category": "Karadeniz",
     "isVerifiedAlive": true
   },
   {
@@ -21022,21 +19200,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2671,
-    "name": "Isparta Radyo 32",
-    "categoryId": 1032,
-    "url": "https://yayin.radyo32.com:3232/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ispartaradyo32.png",
-    "logoKey": "ispartaradyo32",
-    "tags": [],
-    "order": 2671,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2673,
     "name": "Luys TV",
     "categoryId": 0,
@@ -21102,21 +19265,6 @@
     "order": 2677,
     "isPopular": false,
     "category": "Kürtçe",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2679,
-    "name": "Arab Nights Radio",
-    "categoryId": 0,
-    "url": "https://arabnights-prod.live-streams.nl:18020/live",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/arabnightsradio.png",
-    "logoKey": "arabnightsradio",
-    "tags": [],
-    "order": 2679,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -21227,23 +19375,6 @@
     "order": 2686,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2687,
-    "name": "Radyo Genç Ses",
-    "categoryId": 1016,
-    "url": "https://stream.turkiyeradyolari.com/gencsesfm/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bursaradyogencses.png",
-    "logoKey": "bursaradyogencses",
-    "tags": [
-      "dini"
-    ],
-    "order": 2687,
-    "isPopular": false,
-    "category": "Dini",
     "isVerifiedAlive": true
   },
   {
@@ -21677,21 +19808,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2721,
-    "name": "Ediz Fm",
-    "categoryId": 0,
-    "url": "https://edizfm.ozelip.com:8030/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/edizfm.png",
-    "logoKey": "edizfm",
-    "tags": [],
-    "order": 2721,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2722,
     "name": "Akşehir Radyo",
     "categoryId": 0,
@@ -21758,21 +19874,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2729,
-    "name": "Radyo Nabız",
-    "categoryId": 0,
-    "url": "https://radyo.yayindakiler.com:8030/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyo_nabiz.png",
-    "logoKey": "radyo_nabiz",
-    "tags": [],
-    "order": 2729,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2730,
     "name": "Karadenizim Fm",
     "categoryId": 0,
@@ -21787,21 +19888,6 @@
     "order": 2730,
     "isPopular": false,
     "category": "Karadeniz",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2731,
-    "name": "Radyo Taverna",
-    "categoryId": 0,
-    "url": "https://ip20.ozelip.com:9710/stream",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyotaverna2.png",
-    "logoKey": "radyotaverna2",
-    "tags": [],
-    "order": 2731,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": true
   },
   {
@@ -21994,55 +20080,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2766,
-    "name": "Gonca FM",
-    "categoryId": 0,
-    "url": "https://sslyayin.netyayin.net/8912/stream/;stream.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/goncafm.png",
-    "logoKey": "goncafm",
-    "tags": [
-      "dini"
-    ],
-    "order": 2766,
-    "isPopular": false,
-    "category": "Dini",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2770,
-    "name": "Dinar Dost Radyo",
-    "categoryId": 1003,
-    "url": "https://radyo1.radyo-dinle.tc/8062/stream/;stream.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/dinardostradyo.png",
-    "logoKey": "dinardostradyo",
-    "tags": [],
-    "order": 2770,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2772,
-    "name": "Radyo Harman FM",
-    "categoryId": 1006,
-    "url": "https://free.rcast.net/200259",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoharmanfm.png",
-    "logoKey": "radyoharmanfm",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 2772,
-    "isPopular": false,
-    "category": "Halk Müziği",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2775,
     "name": "Amasya Esinti FM",
     "categoryId": 1005,
@@ -22098,21 +20135,6 @@
     "logoKey": "ayfm",
     "tags": [],
     "order": 2791,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
-    "id": 2793,
-    "name": "Akçay Best FM",
-    "categoryId": 1010,
-    "url": "https://cast.akcaybestfm.com.tr/listen/akcay_bestfm/radio",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/akcaybestfm.png",
-    "logoKey": "akcaybestfm",
-    "tags": [],
-    "order": 2793,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": true
@@ -22272,21 +20294,6 @@
     "isVerifiedAlive": true
   },
   {
-    "id": 2825,
-    "name": "Filiz FM",
-    "categoryId": 1049,
-    "url": "https://anadolu.liderhost.com.tr/9404/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/filizfm.png",
-    "logoKey": "filizfm",
-    "tags": [],
-    "order": 2825,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": true
-  },
-  {
     "id": 2831,
     "name": "Radio City",
     "categoryId": 0,
@@ -22335,40 +20342,6 @@
     "order": 218,
     "isPopular": true,
     "category": "Haber - Spor",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2474,
-    "name": "Dada Radyo",
-    "categoryId": 1035,
-    "url": "https://radyo.yayin.com.tr:5088/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/dadaradyo.png",
-    "logoKey": "dadaradyo",
-    "tags": [
-      "pop"
-    ],
-    "order": 250,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2525,
-    "name": "FG Slow",
-    "categoryId": 0,
-    "url": "https://futuregenerationmedia.radyotvonline.net/shoutcast/play/fgslow",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/fgslow.png",
-    "logoKey": "fgslow",
-    "tags": [
-      "slow"
-    ],
-    "order": 250,
-    "isPopular": false,
-    "category": "Slow",
     "isVerifiedAlive": false
   },
   {
@@ -22423,81 +20396,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 360,
-    "name": "Malatya Radyo Huzur",
-    "categoryId": 1044,
-    "url": "https://stream.turkiyeradyolari.com/malatyaradyohuzur/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/malatyaradyohuzur2.png",
-    "logoKey": "malatyaradyohuzur2",
-    "tags": [],
-    "order": 561,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 375,
-    "name": "Kahramanmaraş Cesur Fm",
-    "categoryId": 1046,
-    "url": "https://yayin.cesurfm.com:8146/stream?",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/marascesurfm2.png",
-    "logoKey": "marascesurfm2",
-    "tags": [],
-    "order": 576,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 378,
-    "name": "Kahramanmaraş Afşin Radyo",
-    "categoryId": 1046,
-    "url": "https://radyo.arkacadde.org/4646",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/marasafsinradyo2.png",
-    "logoKey": "marasafsinradyo2",
-    "tags": [],
-    "order": 579,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 383,
-    "name": "Muğla Ortaca Fm",
-    "categoryId": 1048,
-    "url": "https://live.radyotvonline.com:9100/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/muglaortacafm2.png",
-    "logoKey": "muglaortacafm2",
-    "tags": [],
-    "order": 587,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 405,
-    "name": "Ordu Radyo Net",
-    "categoryId": 1052,
-    "url": "https://anadolu.liderhost.com.tr/8052/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radionet2.png",
-    "logoKey": "radionet2",
-    "tags": [],
-    "order": 615,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 588,
     "name": "İTÜ Radyo Jazz/Blue",
     "categoryId": 0,
@@ -22532,23 +20430,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 674,
-    "name": "Antalya Bizim Fm",
-    "categoryId": 1007,
-    "url": "https://radyo.medyahost.com.tr/8010/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/antalyabizimfm2.png",
-    "logoKey": "antalyabizimfm2",
-    "tags": [
-      "karışık"
-    ],
-    "order": 823,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 675,
     "name": "Karaman Çağdaş Fm",
     "categoryId": 1070,
@@ -22561,113 +20442,6 @@
       "karışık"
     ],
     "order": 824,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 786,
-    "name": "Ankara Radyo Başkent",
-    "categoryId": 1006,
-    "url": "http://212.174.58.161:8000/1042",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ankararadyobaskent2.png",
-    "logoKey": "ankararadyobaskent2",
-    "tags": [],
-    "order": 918,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 842,
-    "name": "Tokat Yöre Fm",
-    "categoryId": 1060,
-    "url": "http://yayin.yayindakiler.com:4082/;",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/tokatyorefm2.png",
-    "logoKey": "tokatyorefm2",
-    "tags": [],
-    "order": 1002,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 851,
-    "name": "Samsun Haber Radyo",
-    "categoryId": 1055,
-    "url": "https://sslyayin.radyoyayini.com/8014/stream/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/samsunhaberradyo.png",
-    "logoKey": "samsunhaberradyo",
-    "tags": [],
-    "order": 1007,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 898,
-    "name": "Hayatmix Arabesk",
-    "categoryId": "",
-    "url": "https://radyo.yayin.com.tr:4078/mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/hayatmix2.png",
-    "logoKey": "hayatmix2",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 1032,
-    "isPopular": false,
-    "category": "Arabesk",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 950,
-    "name": "Yozgat Radyo 66",
-    "categoryId": 1066,
-    "url": "https://anadolu.liderhost.com.tr/8020/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/yozgatradyo66.png",
-    "logoKey": "yozgatradyo66",
-    "tags": [],
-    "order": 1054,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 1003,
-    "name": "Radyo Tokat",
-    "categoryId": 1060,
-    "url": "https://radyo.yayin.com.tr:5908/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyotokat.png",
-    "logoKey": "radyotokat",
-    "tags": [],
-    "order": 1097,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 1031,
-    "name": "Samsun Radyo Gerçek",
-    "categoryId": 1055,
-    "url": "https://ssl120.radyotelekom.com.tr/radyogercek/stream/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/samsunradyogercek.png",
-    "logoKey": "samsunradyogercek",
-    "tags": [],
-    "order": 1123,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": false
@@ -22688,40 +20462,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 1123,
-    "name": "Bozkurtlar Fm",
-    "categoryId": 0,
-    "url": "https://live.radyo.in/6098/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bozkurtlarfm.png",
-    "logoKey": "bozkurtlarfm",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 1230,
-    "isPopular": false,
-    "category": "Halk Müziği",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 1172,
-    "name": "Radyo Boğaziçi",
-    "categoryId": 0,
-    "url": "http://nova.radyobogazici.net:7008/listen",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyobogazici.png",
-    "logoKey": "radyobogazici",
-    "tags": [
-      "karışık"
-    ],
-    "order": 1454,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 1201,
     "name": "Alanya Fm",
     "categoryId": 1007,
@@ -22732,21 +20472,6 @@
     "logoKey": "alanyafm",
     "tags": [],
     "order": 1532,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 1696,
-    "name": "Elbistan Kent Fm",
-    "categoryId": 1046,
-    "url": "https://radyo.arkacadde.org/4648",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/elbistankentfm.png",
-    "logoKey": "elbistankentfm",
-    "tags": [],
-    "order": 1741,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": false
@@ -22782,54 +20507,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 1753,
-    "name": "Malatya Radyo Zafer",
-    "categoryId": 1044,
-    "url": "https://radyozafer.ozelip.com:8034/;*.nsv",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/malatyaradyozafer.png",
-    "logoKey": "malatyaradyozafer",
-    "tags": [],
-    "order": 1794,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 1796,
-    "name": "Radyo Ataşehir",
-    "categoryId": 1034,
-    "url": "http://162.254.207.45:9300/;",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoatasehir.png",
-    "logoKey": "radyoatasehir",
-    "tags": [],
-    "order": 1853,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 1821,
-    "name": "KSU Radyo",
-    "categoryId": 0,
-    "url": "https://radyo2.ksu.edu.tr:8443/live",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ksuradyo.png",
-    "logoKey": "ksuradyo",
-    "tags": [
-      "pop",
-      "rock"
-    ],
-    "order": 1874,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 1828,
     "name": "Polis Radyosu TSM",
     "categoryId": 0,
@@ -22847,21 +20524,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 1846,
-    "name": "Mavi Radyo Adana",
-    "categoryId": 1001,
-    "url": "https://stream.radyolarburada.com/radio/8260/maviradyo/live",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/maviradyoadana.png",
-    "logoKey": "maviradyoadana",
-    "tags": [],
-    "order": 1885,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 1913,
     "name": "Miraç Fm",
     "categoryId": 0,
@@ -22876,218 +20538,6 @@
     "order": 1952,
     "isPopular": false,
     "category": "Dini",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 1972,
-    "name": "Radyo Gold",
-    "categoryId": 0,
-    "url": "https://ssl120.radyotelekom.com.tr/8340/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyogoldfm.png",
-    "logoKey": "radyogoldfm",
-    "tags": [
-      "karışık"
-    ],
-    "order": 2015,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2020,
-    "name": "Akdeniz Magazin Fm",
-    "categoryId": 1007,
-    "url": "https://ssl120.radyotelekom.com.tr:10960/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/akdenizmagazinfm.png",
-    "logoKey": "akdenizmagazinfm",
-    "tags": [],
-    "order": 2039,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2065,
-    "name": "Radyo K Kırıkkale",
-    "categoryId": 1071,
-    "url": "https://dinle.radyok.com/9950/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyokkirikkale.png",
-    "logoKey": "radyokkirikkale",
-    "tags": [],
-    "order": 2077,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2109,
-    "name": "Dem Radyo",
-    "categoryId": 0,
-    "url": "https://s1.voscast.com:9573/live",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/demradyo2.png",
-    "logoKey": "demradyo2",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 2114,
-    "isPopular": false,
-    "category": "Halk Müziği",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2201,
-    "name": "Anka Radyo",
-    "categoryId": 1006,
-    "url": "https://ankaradyo.ozelip.net/8038/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/ankaradyo.png",
-    "logoKey": "ankaradyo",
-    "tags": [],
-    "order": 2201,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2215,
-    "name": "Radyo 16.5",
-    "categoryId": 0,
-    "url": "http://uk6freenew.listen2myradio.com:36765/;",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyo165.png",
-    "logoKey": "radyo165",
-    "tags": [],
-    "order": 2215,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2216,
-    "name": "Ordu Radyo Duble",
-    "categoryId": 1052,
-    "url": "https://yayin5.radyohizmeti.com/8164/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/orduradyoduble5.png",
-    "logoKey": "orduradyoduble5",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 2216,
-    "isPopular": false,
-    "category": "Arabesk",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2220,
-    "name": "Frekans Avrupa",
-    "categoryId": 0,
-    "url": "https://stream.laut.fm/frekansavrupa",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/frekansavrupa.png",
-    "logoKey": "frekansavrupa",
-    "tags": [
-      "karışık",
-      "pop"
-    ],
-    "order": 2220,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2244,
-    "name": "Azərbaycan Radiosu",
-    "categoryId": 0,
-    "url": "http://str.yodacdn.net/radio_respublica/index.m3u8",
-    "format": "hls",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/azerbaycanradiosu.png",
-    "logoKey": "azerbaycanradiosu",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2244,
-    "isPopular": false,
-    "category": "Azerbaycan",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2249,
-    "name": "Radio Int. Azərbaycan",
-    "categoryId": 0,
-    "url": "http://str.yodacdn.net/radio_int/index.m3u8",
-    "format": "hls",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radiointazerbaycan2.png",
-    "logoKey": "radiointazerbaycan2",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2249,
-    "isPopular": false,
-    "category": "Azerbaycan",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2280,
-    "name": "Bozok Fm",
-    "categoryId": 1066,
-    "url": "http://radyo.bozok.edu.tr/canli/stream",
-    "format": "stream",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/bozokfm.png",
-    "logoKey": "bozokfm",
-    "tags": [],
-    "order": 2280,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2282,
-    "name": "Radyo Sefa",
-    "categoryId": 0,
-    "url": "https://host10.onlineradyotv.net/8500/stream/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyosefa.png",
-    "logoKey": "radyosefa",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 2282,
-    "isPopular": false,
-    "category": "Halk Müziği",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2296,
-    "name": "AGFM",
-    "categoryId": 0,
-    "url": "http://nue01-edge01.itdc.ge/fm-ag-101.5/tracks-a1/mono.m3u8",
-    "format": "hls",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/agfm.png",
-    "logoKey": "agfm",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2296,
-    "isPopular": false,
-    "category": "Azerbaycan",
     "isVerifiedAlive": false
   },
   {
@@ -23109,55 +20559,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 2314,
-    "name": "CBC FM",
-    "categoryId": 0,
-    "url": "https://stream.cbctv.az:5443/LiveApp/streams/cbcfm.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/cbcfm.png",
-    "logoKey": "cbcfm",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2314,
-    "isPopular": false,
-    "category": "Azerbaycan",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2315,
-    "name": "AN.T",
-    "categoryId": 0,
-    "url": "https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8",
-    "format": "hls",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/anttv.png",
-    "logoKey": "anttv",
-    "tags": [
-      "azeri"
-    ],
-    "order": 2315,
-    "isPopular": false,
-    "category": "Azerbaycan",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2316,
-    "name": "CipCip",
-    "categoryId": 0,
-    "url": "https://stream.zeno.fm/bqrnn6cx868uv",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/cipcip.png",
-    "logoKey": "cipcip",
-    "tags": [],
-    "order": 2316,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 2332,
     "name": "Radio Day.Az",
     "categoryId": 0,
@@ -23172,72 +20573,6 @@
     "order": 2332,
     "isPopular": false,
     "category": "Azerbaycan",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2352,
-    "name": "rateau fm",
-    "categoryId": 0,
-    "url": "http://62.141.38.192:8000/radio.mp3",
-    "format": "mp3",
-    "isHttps": false,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/rateaufm.png",
-    "logoKey": "rateaufm",
-    "tags": [
-      "yabancı"
-    ],
-    "order": 2352,
-    "isPopular": false,
-    "category": "Yabancı Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2360,
-    "name": "Dua Radyo",
-    "categoryId": 0,
-    "url": "https://duaradyo.ozelip.com:8030/;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/duaradyo.png",
-    "logoKey": "duaradyo",
-    "tags": [
-      "dini"
-    ],
-    "order": 2360,
-    "isPopular": false,
-    "category": "Dini",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2390,
-    "name": "Klas Radio",
-    "categoryId": 0,
-    "url": "https://anadolu.liderhost.com.tr/9040/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/klasradio.png",
-    "logoKey": "klasradio",
-    "tags": [
-      "yabancı"
-    ],
-    "order": 2390,
-    "isPopular": false,
-    "category": "Yabancı Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2453,
-    "name": "Hatay İmmanuel Fm",
-    "categoryId": 1031,
-    "url": "https://netyayin.jsproduksiyon.com:9010/immanuel",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/hatayimmanuelfm.png",
-    "logoKey": "hatayimmanuelfm",
-    "tags": [],
-    "order": 2453,
-    "isPopular": false,
-    "category": "Pop",
     "isVerifiedAlive": false
   },
   {
@@ -23258,21 +20593,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 2486,
-    "name": "Coast 70s",
-    "categoryId": 0,
-    "url": "https://streaming04.liveboxstream.uk/proxy/cibroad1?mp=/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/coast70s.png",
-    "logoKey": "coast70s",
-    "tags": [],
-    "order": 2486,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 2514,
     "name": "Radyo Horoz",
     "categoryId": 1020,
@@ -23283,36 +20603,6 @@
     "logoKey": "radyohoroz",
     "tags": [],
     "order": 2514,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2530,
-    "name": "Kocaeli Radyo Şahin",
-    "categoryId": 1041,
-    "url": "https://sslyayin.netyayin.net/8070/stream/;stream.mp3",
-    "format": "aac",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/kocaeliradyosahin.png",
-    "logoKey": "kocaeliradyosahin",
-    "tags": [],
-    "order": 2530,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2538,
-    "name": "Turgutlu Ege Fm",
-    "categoryId": 1045,
-    "url": "https://sslyayin.netyayin.net:10979//;",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/turgutluegefm.png",
-    "logoKey": "turgutluegefm",
-    "tags": [],
-    "order": 2538,
     "isPopular": false,
     "category": "Pop",
     "isVerifiedAlive": false
@@ -23330,38 +20620,6 @@
     "order": 2546,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2557,
-    "name": "Banaz Dost Fm",
-    "categoryId": 1064,
-    "url": "https://stream.turkiyeradyolari.com/banazdostfm/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/banazdostfm.png",
-    "logoKey": "banazdostfm",
-    "tags": [],
-    "order": 2557,
-    "isPopular": false,
-    "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2599,
-    "name": "Radyo Anadolu",
-    "categoryId": 0,
-    "url": "https://radyoanadolu.ozelip.com:8028/;stream.mp3",
-    "format": "mp3",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoanadolu.png",
-    "logoKey": "radyoanadolu",
-    "tags": [
-      "halkmüzik"
-    ],
-    "order": 2599,
-    "isPopular": false,
-    "category": "Halk Müziği",
     "isVerifiedAlive": false
   },
   {
@@ -23399,23 +20657,6 @@
     "isVerifiedAlive": false
   },
   {
-    "id": 2618,
-    "name": "Radyo Sılakeş",
-    "categoryId": 0,
-    "url": "https://ssl120.radyotelekom.com.tr/8226/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyosilakes.png",
-    "logoKey": "radyosilakes",
-    "tags": [
-      "arabesk"
-    ],
-    "order": 2618,
-    "isPopular": false,
-    "category": "Arabesk",
-    "isVerifiedAlive": false
-  },
-  {
     "id": 2646,
     "name": "Viyana Fm 90lar",
     "categoryId": 0,
@@ -23445,23 +20686,6 @@
     "order": 2702,
     "isPopular": false,
     "category": "Pop",
-    "isVerifiedAlive": false
-  },
-  {
-    "id": 2704,
-    "name": "Radyo Serik",
-    "categoryId": 0,
-    "url": "https://live.sinirsizhost.com.tr:8040/stream",
-    "format": "stream",
-    "isHttps": true,
-    "logo": "https://nebyanradio.ams3.cdn.digitaloceanspaces.com/images/turkey/radyoserik.png",
-    "logoKey": "radyoserik",
-    "tags": [
-      "oyunhavası"
-    ],
-    "order": 2704,
-    "isPopular": false,
-    "category": "Oyun Havası",
     "isVerifiedAlive": false
   },
   {
