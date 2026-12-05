@@ -61,9 +61,11 @@ class RadioStorage {
   static getFavorites() {
     try {
       const data = localStorage.getItem(this.KEYS.FAVORITES);
-      return data ? JSON.parse(data) : [2, 3, 6, 8]; // Defaults: Power Türk, Süper FM, Kral FM, Slow Türk
+      if (!data) return [];
+      const parsed = JSON.parse(data);
+      return Array.isArray(parsed) ? parsed : [];
     } catch {
-      return [2, 3, 6, 8];
+      return [];
     }
   }
 
