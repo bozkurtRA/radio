@@ -10,6 +10,7 @@ class RadioApp {
     this.currentView = document.documentElement.dataset.uiView === 'desktop' ? 'desktop' : 'mobile';
 
     this.stations = [];
+    this.stationMap = new Map();
     this.searchQuery = '';
     this.renderedLimit = 120;
     this._dirObserver = null;
@@ -172,6 +173,16 @@ class RadioApp {
 
     // A2HS Dismiss
     this.dom.a2hsDismissBtn?.addEventListener('click', () => this.dismissA2HS());
+
+    // Preconnect to station host on pointerdown so DNS+TLS starts before click completes
+    this.dom.viewport?.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('.dir-fav-btn')) return;
+      const row = e.target.closest('.dir-station-row[data-st-id]');
+      if (!row) return;
+      const stId = parseInt(row.getAttribute('data-st-id'), 10);
+      const st = this.getStationById(stId);
+      if (st) this.audioEngine.warmConnection(st.url);
+    }, { passive: true });
 
     // Mobile Viewport Event Delegation (Station rows, fav toggle, search, settings buttons)
     this.dom.viewport?.addEventListener('click', (e) => {
@@ -369,6 +380,7 @@ class RadioApp {
         _normName: this._normalizeText(st.name),
         _normTags: Array.isArray(st.tags) ? st.tags.map(t => this._normalizeText(t)).join(' ') : ''
       }));
+      this.stationMap = new Map(this.stations.map(st => [st.id, st]));
 
       if (this.stations.length > 0 && !this.audioEngine.currentStation) {
         this.audioEngine.currentStation = this.stations[0];
@@ -518,8 +530,7 @@ class RadioApp {
     }
 
     const currentId = station ? station.id : (this.audioEngine.currentStation ? this.audioEngine.currentStation.id : null);
-    document.querySelectorAll('.dir-station-row').forEach(row => {
-      const id = parseInt(row.getAttribute('data-st-id'), 10);
+    const updateRow = (row, id) => {
       const isRowPlaying = isPlaying && id === currentId;
       const playSvg = row.querySelector('.row-play-svg');
       const pauseSvg = row.querySelector('.row-pause-svg');
@@ -528,7 +539,17 @@ class RadioApp {
         pauseSvg.style.display = isRowPlaying ? 'block' : 'none';
       }
       row.classList.toggle('active', id === currentId);
+    };
+
+    document.querySelectorAll('.dir-station-row.active').forEach(row => {
+      const id = parseInt(row.getAttribute('data-st-id'), 10);
+      if (id !== currentId) updateRow(row, id);
     });
+    if (currentId != null) {
+      document.querySelectorAll(`.dir-station-row[data-st-id="${currentId}"]`).forEach(row => {
+        updateRow(row, currentId);
+      });
+    }
 
     if (this.dom.vizBars) {
       this.dom.vizBars.forEach(b => b.classList.toggle('active', isPlaying));
@@ -1010,7 +1031,7 @@ class RadioApp {
 
         <!-- App Version & Force Reload -->
         <div style="background:var(--surface-card); border:1px solid var(--glass-border); border-radius:20px; padding:18px; text-align:center;">
-          <div style="font-size:14px; font-weight:700; margin-bottom:4px;">🔄 Sürüm Bilgisi (v2.3.1)</div>
+          <div style="font-size:14px; font-weight:700; margin-bottom:4px;">🔄 Sürüm Bilgisi (v2.3.2)</div>
           <div style="font-size:12px; color:var(--text-secondary); margin-bottom:12px;">
             En güncel arayüz ve yayın listesini anında çekmek için önbelleği sıfırlayıp yenileyebilirsiniz.
           </div>
@@ -1204,7 +1225,7 @@ class RadioApp {
   }
 
   getStationById(id) {
-    return this.stations.find(s => s.id === id);
+    return this.stationMap.get(id) || null;
   }
 
   _setupAntiCopyProtections() {
@@ -1434,7 +1455,7 @@ class RadioApp {
     if ('serviceWorker' in navigator) {
       const hadController = Boolean(navigator.serviceWorker.controller);
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js?v=2.3.1').then((reg) => {
+        navigator.serviceWorker.register('./sw.js?v=2.3.2').then((reg) => {
           reg.update();
         }).catch((err) => {
           console.log('[rAdio] SW registration notice:', err.message);

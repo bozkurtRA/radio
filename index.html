@@ -44,13 +44,21 @@
   <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">
   <link rel="manifest" href="./manifest.webmanifest">
 
+  <!-- Preconnect to Top Streaming CDNs for faster first-click playback -->
+  <link rel="preconnect" href="https://radyo.yayin.com.tr" crossorigin>
+  <link rel="preconnect" href="https://anadolu.liderhost.com.tr" crossorigin>
+  <link rel="preconnect" href="https://sslyayin.netyayin.net" crossorigin>
+  <link rel="preconnect" href="https://stream.turkiyeradyolari.com" crossorigin>
+  <link rel="dns-prefetch" href="https://playerservices.streamtheworld.com">
+  <link rel="dns-prefetch" href="https://moondigitaledge.radyotvonline.net">
+
   <!-- Stylesheets with versioning -->
-  <link rel="stylesheet" href="./css/main.css?v=2.3.1">
-  <link rel="stylesheet" href="./css/modern.css?v=2.3.1">
-  <link rel="stylesheet" href="./css/directory.css?v=2.3.1">
-  <link rel="stylesheet" href="./css/player.css?v=2.3.1">
-  <link rel="stylesheet" href="./css/auth.css?v=2.3.1">
-  <link rel="stylesheet" href="./css/desktop.css?v=2.3.1">
+  <link rel="stylesheet" href="./css/main.css?v=2.3.2">
+  <link rel="stylesheet" href="./css/modern.css?v=2.3.2">
+  <link rel="stylesheet" href="./css/directory.css?v=2.3.2">
+  <link rel="stylesheet" href="./css/player.css?v=2.3.2">
+  <link rel="stylesheet" href="./css/auth.css?v=2.3.2">
+  <link rel="stylesheet" href="./css/desktop.css?v=2.3.2">
 
   <!-- Hls.js for non-Safari browsers (Safari & iOS use native hardware HLS) -->
   <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
@@ -480,7 +488,7 @@
       <div class="about-header-top">
         <div class="about-app-brand">
           <img src="./assets/brand/logo.svg" alt="rAdio" width="94" height="32">
-          <span class="about-version-badge" id="aboutModalTitle">v2.3.1 PWA</span>
+          <span class="about-version-badge" id="aboutModalTitle">v2.3.2 PWA</span>
         </div>
         <button type="button" class="icon-btn" id="aboutCloseTopBtn" aria-label="Kapat">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -624,10 +632,10 @@
   </script>
 
   <!-- JavaScript Modules with versioning -->
-  <script src="./js/storage.js?v=2.3.1"></script>
-  <script src="./js/metadata-service.js?v=2.3.1"></script>
-  <script src="./js/audio-engine.js?v=2.3.1"></script>
-  <script src="./js/desktop-ui.js?v=2.3.1"></script>
-  <script src="./js/app.js?v=2.3.1"></script>
+  <script src="./js/storage.js?v=2.3.2"></script>
+  <script src="./js/metadata-service.js?v=2.3.2"></script>
+  <script src="./js/audio-engine.js?v=2.3.2"></script>
+  <script src="./js/desktop-ui.js?v=2.3.2"></script>
+  <script src="./js/app.js?v=2.3.2"></script>
 </body>
 </html>

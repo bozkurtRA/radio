@@ -33,6 +33,9 @@ class RadioAudioEngine {
     this._errorInfo = null;
     this._stallBaselineTime = 0;
     this._previousVolume = this.audio.volume > 0 ? this.audio.volume : 0.85;
+    this._lastWarmedOrigin = '';
+    this._metadataStartedSessionId = -1;
+    this._metadataFallbackTimer = null;
 
     this.listeners = {
       play: [],
@@ -152,6 +155,7 @@ class RadioAudioEngine {
       this.clearReconnect();
       this._syncMediaSessionPlaybackState('playing');
       this._setupMediaSessionHandlers();
+      this._ensureMetadataStarted(this._playSessionId, this.currentStation);
       this.emit('play', this.currentStation);
     });
 
@@ -473,11 +477,10 @@ class RadioAudioEngine {
     this.emit('stationChange', station);
     this.emit('loading', station);
 
+    this.warmConnection(station.url);
     this._playCandidate(this.candidateUrls[0], sessionId);
     this._updateMediaSession(station);
-    if (this.metadataService) {
-      this.metadataService.start(station);
-    }
+    this._scheduleMetadataForSession(sessionId, station);
   }
 
   retryCurrentStation() {
@@ -502,15 +505,59 @@ class RadioAudioEngine {
     this.currentCandidateIndex = 0;
 
     this.emit('loading', station);
+    this.warmConnection(station.url);
     this._playCandidate(this.candidateUrls[0], sessionId);
-    if (this.metadataService) {
-      this.metadataService.start(station);
+    this._scheduleMetadataForSession(sessionId, station);
+  }
+
+  warmConnection(streamUrl) {
+    if (!streamUrl || typeof document === 'undefined' || !document.head) return;
+    try {
+      const origin = new URL(streamUrl).origin;
+      if (!origin || !origin.startsWith('http') || origin === this._lastWarmedOrigin) return;
+      this._lastWarmedOrigin = origin;
+      let link = document.getElementById('radioStreamPreconnect');
+      if (!link) {
+        link = document.createElement('link');
+        link.id = 'radioStreamPreconnect';
+        link.rel = 'preconnect';
+        link.crossOrigin = 'anonymous';
+        document.head.appendChild(link);
+      }
+      link.href = origin;
+    } catch {}
+  }
+
+  _clearMetadataFallback() {
+    if (this._metadataFallbackTimer) {
+      clearTimeout(this._metadataFallbackTimer);
+      this._metadataFallbackTimer = null;
     }
+  }
+
+  _scheduleMetadataForSession(sessionId, station) {
+    this._clearMetadataFallback();
+    if (!this.metadataService || !station) return;
+    // Let audio TLS + initial bytes win the race before querying external metadata APIs
+    this._metadataFallbackTimer = setTimeout(() => {
+      this._metadataFallbackTimer = null;
+      this._ensureMetadataStarted(sessionId, station);
+    }, 1200);
+  }
+
+  _ensureMetadataStarted(sessionId, station) {
+    if (!this.metadataService || !station) return;
+    if (sessionId !== this._playSessionId || this.isIntentionalPause) return;
+    if (this._metadataStartedSessionId === sessionId) return;
+    this._clearMetadataFallback();
+    this._metadataStartedSessionId = sessionId;
+    this.metadataService.start(station);
   }
 
   _teardownPlayback(resetAudioSrc = true, pauseAudio = true) {
     this.clearReconnect();
     this.clearWatchdog();
+    this._clearMetadataFallback();
 
     if (this.hls) {
       try {
@@ -569,7 +616,6 @@ class RadioAudioEngine {
     // 1. Apple Safari / iOS: native hardware HLS playback
     if (preferNativeHls) {
       this.audio.src = streamUrl;
-      this.audio.load();
       this._attemptPlay(sessionId, attemptToken);
       return;
     }
@@ -582,13 +628,14 @@ class RadioAudioEngine {
       const hls = new window.Hls({
         enableWorker: true,
         lowLatencyMode: false,
-        backBufferLength: 30,
-        maxBufferLength: 30,
-        maxMaxBufferLength: 60,
-        manifestLoadingTimeOut: 10000,
-        manifestLoadingMaxRetry: 1,
-        levelLoadingTimeOut: 10000,
-        fragLoadingTimeOut: 12000,
+        backBufferLength: 10,
+        maxBufferLength: 12,
+        maxMaxBufferLength: 24,
+        startFragPrefetch: true,
+        manifestLoadingTimeOut: 6000,
+        manifestLoadingMaxRetry: 0,
+        levelLoadingTimeOut: 6000,
+        fragLoadingTimeOut: 8000,
         xhrSetup: (xhr) => {
           xhr.withCredentials = false;
         }
@@ -624,14 +671,12 @@ class RadioAudioEngine {
     // 3. Fallback native HLS if Hls.js is unavailable on an HLS-capable browser
     if (isHls && this._canPlayNativeHls()) {
       this.audio.src = streamUrl;
-      this.audio.load();
       this._attemptPlay(sessionId, attemptToken);
       return;
     }
 
     // 4. Direct HTML5 Audio (AAC, MP3, Icecast, Shoutcast, OGG)
     this.audio.src = streamUrl;
-    this.audio.load();
     this._attemptPlay(sessionId, attemptToken);
   }
 
@@ -660,6 +705,7 @@ class RadioAudioEngine {
         this.clearReconnect();
         this._syncMediaSessionPlaybackState('playing');
         this._setupMediaSessionHandlers();
+        this._ensureMetadataStarted(sessionId, this.currentStation);
         this.emit('play', this.currentStation);
       }).catch((err) => {
         if (sessionId !== this._playSessionId || attemptToken !== this._attemptToken || this.isIntentionalPause) return;
@@ -893,7 +939,8 @@ class RadioAudioEngine {
 
   _startWatchdog(sessionId, isMidStreamCheck = false, attemptToken = this._attemptToken) {
     this.clearWatchdog();
-    const timeoutMs = isMidStreamCheck ? 8500 : 10000;
+    const hasMoreCandidates = this.currentCandidateIndex + 1 < this.candidateUrls.length;
+    const timeoutMs = isMidStreamCheck ? 8500 : (hasMoreCandidates ? 5500 : 8000);
     const baseline = Number.isFinite(this.audio.currentTime) ? this.audio.currentTime : 0;
 
     this.watchdogTimer = setTimeout(() => {

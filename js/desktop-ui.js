@@ -151,12 +151,29 @@ class RadioDesktopUI {
     this.dom.densityGridBtn?.addEventListener('click', () => this.setDensity('grid'));
     this.dom.densityListBtn?.addEventListener('click', () => this.setDensity('list'));
 
+    this.dom.featuredRow?.addEventListener('pointerdown', (e) => {
+      const chip = e.target.closest('[data-st-id]');
+      if (!chip) return;
+      const stId = parseInt(chip.getAttribute('data-st-id'), 10);
+      const st = this.app.getStationById(stId);
+      if (st) this.app.audioEngine.warmConnection(st.url);
+    }, { passive: true });
+
     this.dom.featuredRow?.addEventListener('click', (e) => {
       const chip = e.target.closest('[data-st-id]');
       if (!chip) return;
       const stId = parseInt(chip.getAttribute('data-st-id'), 10);
       this.app.handleStationRowClick(stId);
     });
+
+    this.dom.grid?.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('.pc-card-fav-btn')) return;
+      const selectBtn = e.target.closest('.pc-card-select');
+      if (!selectBtn) return;
+      const stId = parseInt(selectBtn.getAttribute('data-st-id'), 10);
+      const st = this.app.getStationById(stId);
+      if (st) this.app.audioEngine.warmConnection(st.url);
+    }, { passive: true });
 
     this.dom.grid?.addEventListener('click', (e) => {
       const favBtn = e.target.closest('.pc-card-fav-btn');
@@ -649,15 +666,19 @@ class RadioDesktopUI {
     const pauseSvg = '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
 
     if (this.dom.featuredRow) {
-      this.dom.featuredRow.querySelectorAll('.pc-quick-chip').forEach(chip => {
+      this.dom.featuredRow.querySelectorAll('.pc-quick-chip.active').forEach(chip => {
         const id = parseInt(chip.getAttribute('data-st-id'), 10);
-        chip.classList.toggle('active', id === curId);
+        if (id !== curId) chip.classList.remove('active');
       });
+      if (curId != null) {
+        this.dom.featuredRow.querySelectorAll(`.pc-quick-chip[data-st-id="${curId}"]`).forEach(chip => {
+          chip.classList.add('active');
+        });
+      }
     }
 
     if (this.dom.grid) {
-      this.dom.grid.querySelectorAll('.pc-station-card').forEach(card => {
-        const id = parseInt(card.getAttribute('data-pc-card-id'), 10);
+      const syncCard = (card, id) => {
         const isCur = id === curId;
         const isLive = isCur && state.isPlaying;
         card.classList.toggle('active', isCur);
@@ -680,7 +701,17 @@ class RadioDesktopUI {
             chip.remove();
           }
         }
+      };
+
+      this.dom.grid.querySelectorAll('.pc-station-card.active').forEach(card => {
+        const id = parseInt(card.getAttribute('data-pc-card-id'), 10);
+        if (id !== curId) syncCard(card, id);
       });
+      if (curId != null) {
+        this.dom.grid.querySelectorAll(`.pc-station-card[data-pc-card-id="${curId}"]`).forEach(card => {
+          syncCard(card, curId);
+        });
+      }
     }
 
     if (this.navSection === 'recent') {
